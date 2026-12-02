@@ -19,7 +19,6 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-API_AVAILABLE(ios(10.0))
 @interface QGNotificationSdk : NSObject
 
 /*!
@@ -206,7 +205,7 @@ API_AVAILABLE(ios(10.0))
  @code
  [[QGNotificationSdk sharedInstanceWithAppGroup:APP_GROUP] carousel:carousel didSelectItemAtIndex:index withExtensionContext:self.extensionContext];
  */
-- (void)carousel:(iCarousel *)carousel didSelectItemAtIndex:(NSInteger)index withExtensionContext:(NSExtensionContext * _Nullable)context API_AVAILABLE(ios(12.0));
+- (void)carousel:(iCarousel *)carousel didSelectItemAtIndex:(NSInteger)index withExtensionContext:(NSExtensionContext * _Nullable)context;
 
 /*!
  @method
@@ -221,7 +220,7 @@ API_AVAILABLE(ios(10.0))
  [[QGNotificationSdk sharedInstanceWithAppGroup:APP_GROUP] carouselDidEndDragging:carousel willDecelerate:decelerate];
  
  */
-- (void)carouselDidEndDragging:(iCarousel *)carousel willDecelerate:(BOOL)decelerate API_AVAILABLE(ios(12.0));
+- (void)carouselDidEndDragging:(iCarousel *)carousel willDecelerate:(BOOL)decelerate;
 
 /*!
  @method

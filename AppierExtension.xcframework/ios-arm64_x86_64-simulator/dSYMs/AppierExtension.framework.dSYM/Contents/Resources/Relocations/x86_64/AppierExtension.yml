@@ -1,0 +1,600 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/runner/Library/Developer/Xcode/DerivedData/Appier-cymfbwxxhojxqqgfgcchpqmknfhr/Build/Intermediates.noindex/ArchiveIntermediates/AppierExtension/InstallationBuildProductsLocation/Library/Frameworks/AppierExtension.framework/AppierExtension'
+relocations:
+  - { offset: 0xBDCF9, size: 0x8, addend: 0x0, symName: _AppierExtensionVersionString, symObjAddr: 0x0, symBinAddr: 0x1E1C0, symSize: 0x0 }
+  - { offset: 0xBDD2E, size: 0x8, addend: 0x0, symName: _AppierExtensionVersionNumber, symObjAddr: 0x38, symBinAddr: 0x1E1F8, symSize: 0x0 }
+  - { offset: 0xBDD6B, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig initWithAppGroup:]', symObjAddr: 0x0, symBinAddr: 0x1900, symSize: 0xC8 }
+  - { offset: 0xBDDE7, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig initWithAppGroup:]', symObjAddr: 0x0, symBinAddr: 0x1900, symSize: 0xC8 }
+  - { offset: 0xBDE9B, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig fetchRemoteConfig:]', symObjAddr: 0xC8, symBinAddr: 0x19C8, symSize: 0x397 }
+  - { offset: 0xBE1A8, size: 0x8, addend: 0x0, symName: '___49-[AIQNotificationRemoteConfig fetchRemoteConfig:]_block_invoke', symObjAddr: 0x45F, symBinAddr: 0x1D5F, symSize: 0x75 }
+  - { offset: 0xBE249, size: 0x8, addend: 0x0, symName: '___49-[AIQNotificationRemoteConfig fetchRemoteConfig:]_block_invoke_2', symObjAddr: 0x4D4, symBinAddr: 0x1DD4, symSize: 0x16 }
+  - { offset: 0xBE2A0, size: 0x8, addend: 0x0, symName: '___49-[AIQNotificationRemoteConfig fetchRemoteConfig:]_block_invoke.42', symObjAddr: 0x510, symBinAddr: 0x1DEA, symSize: 0x78 }
+  - { offset: 0xBE3B5, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40w, symObjAddr: 0x588, symBinAddr: 0x1E62, symSize: 0x36 }
+  - { offset: 0xBE3DE, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w, symObjAddr: 0x5BE, symBinAddr: 0x1E98, symSize: 0x22 }
+  - { offset: 0xBE409, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig handleRemoteConfigResponse:error:safeCompletion:]', symObjAddr: 0x5E0, symBinAddr: 0x1EBA, symSize: 0x22A }
+  - { offset: 0xBE66D, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig processAndStoreConfig:]', symObjAddr: 0x80A, symBinAddr: 0x20E4, symSize: 0x182 }
+  - { offset: 0xBE778, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig remoteConfigEndpoint]', symObjAddr: 0x98C, symBinAddr: 0x2266, symSize: 0xA }
+  - { offset: 0xBE7AD, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig setRemoteConfigEndpoint:]', symObjAddr: 0x996, symBinAddr: 0x2270, symSize: 0x11 }
+  - { offset: 0xBE7EE, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig urlSession]', symObjAddr: 0x9A7, symBinAddr: 0x2281, symSize: 0xA }
+  - { offset: 0xBE823, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig setUrlSession:]', symObjAddr: 0x9B1, symBinAddr: 0x228B, symSize: 0x11 }
+  - { offset: 0xBE864, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig defaults]', symObjAddr: 0x9C2, symBinAddr: 0x229C, symSize: 0xA }
+  - { offset: 0xBE899, size: 0x8, addend: 0x0, symName: '-[AIQNotificationRemoteConfig .cxx_destruct]', symObjAddr: 0x9CC, symBinAddr: 0x22A6, symSize: 0x33 }
+  - { offset: 0xBEBA8, size: 0x8, addend: 0x0, symName: '-[APRLogger(ObjC) debug:]', symObjAddr: 0x0, symBinAddr: 0x22D9, symSize: 0x152 }
+  - { offset: 0xBEBE3, size: 0x8, addend: 0x0, symName: '-[APRLogger(ObjC) debug:]', symObjAddr: 0x0, symBinAddr: 0x22D9, symSize: 0x152 }
+  - { offset: 0xBED47, size: 0x8, addend: 0x0, symName: '-[APRLogger(ObjC) info:]', symObjAddr: 0x152, symBinAddr: 0x242B, symSize: 0x15C }
+  - { offset: 0xBEE4E, size: 0x8, addend: 0x0, symName: '-[APRLogger(ObjC) warning:]', symObjAddr: 0x2AE, symBinAddr: 0x2587, symSize: 0x15C }
+  - { offset: 0xBEF55, size: 0x8, addend: 0x0, symName: '-[APRLogger(ObjC) error:]', symObjAddr: 0x40A, symBinAddr: 0x26E3, symSize: 0x15C }
+  - { offset: 0xBF05C, size: 0x8, addend: 0x0, symName: '-[APRLogger(ObjC) prefixedFormat:level:category:]', symObjAddr: 0x566, symBinAddr: 0x283F, symSize: 0xEA }
+  - { offset: 0xBF254, size: 0x8, addend: 0x0, symName: '-[AsyncResult init]', symObjAddr: 0x0, symBinAddr: 0x2929, symSize: 0x4E }
+  - { offset: 0xBF3D3, size: 0x8, addend: 0x0, symName: '-[AsyncResult init]', symObjAddr: 0x0, symBinAddr: 0x2929, symSize: 0x4E }
+  - { offset: 0xBF416, size: 0x8, addend: 0x0, symName: '-[AsyncResult initWithDelegate:]', symObjAddr: 0x4E, symBinAddr: 0x2977, symSize: 0x5A }
+  - { offset: 0xBF49A, size: 0x8, addend: 0x0, symName: '-[AsyncResult onStarted]', symObjAddr: 0xA8, symBinAddr: 0x29D1, symSize: 0x3D }
+  - { offset: 0xBF4F1, size: 0x8, addend: 0x0, symName: '-[AsyncResult onSuccess:]', symObjAddr: 0xE5, symBinAddr: 0x2A0E, symSize: 0x69 }
+  - { offset: 0xBF589, size: 0x8, addend: 0x0, symName: '-[AsyncResult onError:errorMessage:exception:]', symObjAddr: 0x14E, symBinAddr: 0x2A77, symSize: 0x8E }
+  - { offset: 0xBF677, size: 0x8, addend: 0x0, symName: '-[AsyncResult onCompleted]', symObjAddr: 0x1DC, symBinAddr: 0x2B05, symSize: 0x3D }
+  - { offset: 0xBF6CE, size: 0x8, addend: 0x0, symName: '-[AsyncResult delegate]', symObjAddr: 0x219, symBinAddr: 0x2B42, symSize: 0xA }
+  - { offset: 0xBF703, size: 0x8, addend: 0x0, symName: '-[AsyncResult setDelegate:]', symObjAddr: 0x223, symBinAddr: 0x2B4C, symSize: 0x11 }
+  - { offset: 0xBF744, size: 0x8, addend: 0x0, symName: '-[AsyncResult .cxx_destruct]', symObjAddr: 0x234, symBinAddr: 0x2B5D, symSize: 0x10 }
+  - { offset: 0xBF7FB, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) numberOfPlaceholdersInCarousel:]', symObjAddr: 0x0, symBinAddr: 0x2B70, symSize: 0x8 }
+  - { offset: 0xBFE63, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) numberOfPlaceholdersInCarousel:]', symObjAddr: 0x0, symBinAddr: 0x2B70, symSize: 0x8 }
+  - { offset: 0xBFEA2, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselWillBeginScrollingAnimation:]', symObjAddr: 0x8, symBinAddr: 0x2B78, symSize: 0x6 }
+  - { offset: 0xBFEDD, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselDidEndScrollingAnimation:]', symObjAddr: 0xE, symBinAddr: 0x2B7E, symSize: 0x6 }
+  - { offset: 0xBFF18, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselDidScroll:]', symObjAddr: 0x14, symBinAddr: 0x2B84, symSize: 0x6 }
+  - { offset: 0xBFF53, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselCurrentItemIndexDidChange:]', symObjAddr: 0x1A, symBinAddr: 0x2B8A, symSize: 0x6 }
+  - { offset: 0xBFF8E, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselWillBeginDragging:]', symObjAddr: 0x20, symBinAddr: 0x2B90, symSize: 0x6 }
+  - { offset: 0xBFFC9, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselDidEndDragging:willDecelerate:]', symObjAddr: 0x26, symBinAddr: 0x2B96, symSize: 0x6 }
+  - { offset: 0xC0010, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselWillBeginDecelerating:]', symObjAddr: 0x2C, symBinAddr: 0x2B9C, symSize: 0x6 }
+  - { offset: 0xC004B, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselDidEndDecelerating:]', symObjAddr: 0x32, symBinAddr: 0x2BA2, symSize: 0x6 }
+  - { offset: 0xC0086, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carousel:shouldSelectItemAtIndex:]', symObjAddr: 0x38, symBinAddr: 0x2BA8, symSize: 0x8 }
+  - { offset: 0xC00D1, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carousel:didSelectItemAtIndex:]', symObjAddr: 0x40, symBinAddr: 0x2BB0, symSize: 0x6 }
+  - { offset: 0xC0118, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carouselItemWidth:]', symObjAddr: 0x46, symBinAddr: 0x2BB6, symSize: 0x9 }
+  - { offset: 0xC0157, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carousel:itemTransformForOffset:baseTransform:]', symObjAddr: 0x4F, symBinAddr: 0x2BBF, symSize: 0x4B }
+  - { offset: 0xC01B1, size: 0x8, addend: 0x0, symName: '-[NSObject(iCarousel) carousel:valueForOption:withDefault:]', symObjAddr: 0x9A, symBinAddr: 0x2C0A, symSize: 0x6 }
+  - { offset: 0xC020A, size: 0x8, addend: 0x0, symName: '-[iCarousel setUp]', symObjAddr: 0xA0, symBinAddr: 0x2C10, symSize: 0x250 }
+  - { offset: 0xC03A0, size: 0x8, addend: 0x0, symName: '-[iCarousel initWithCoder:]', symObjAddr: 0x2F0, symBinAddr: 0x2E60, symSize: 0x8A }
+  - { offset: 0xC0427, size: 0x8, addend: 0x0, symName: '-[iCarousel initWithFrame:]', symObjAddr: 0x37A, symBinAddr: 0x2EEA, symSize: 0x5D }
+  - { offset: 0xC0481, size: 0x8, addend: 0x0, symName: '-[iCarousel dealloc]', symObjAddr: 0x3D7, symBinAddr: 0x2F47, symSize: 0x3E }
+  - { offset: 0xC04C9, size: 0x8, addend: 0x0, symName: '-[iCarousel setDataSource:]', symObjAddr: 0x415, symBinAddr: 0x2F85, symSize: 0x7F }
+  - { offset: 0xC0561, size: 0x8, addend: 0x0, symName: '-[iCarousel setDelegate:]', symObjAddr: 0x494, symBinAddr: 0x3004, symSize: 0xA0 }
+  - { offset: 0xC0605, size: 0x8, addend: 0x0, symName: '-[iCarousel setType:]', symObjAddr: 0x534, symBinAddr: 0x30A4, symSize: 0x25 }
+  - { offset: 0xC0650, size: 0x8, addend: 0x0, symName: '-[iCarousel setVertical:]', symObjAddr: 0x559, symBinAddr: 0x30C9, symSize: 0x23 }
+  - { offset: 0xC069F, size: 0x8, addend: 0x0, symName: '-[iCarousel setScrollOffset:]', symObjAddr: 0x57C, symBinAddr: 0x30EC, symSize: 0x70 }
+  - { offset: 0xC06FC, size: 0x8, addend: 0x0, symName: '-[iCarousel setCurrentItemIndex:]', symObjAddr: 0x5EC, symBinAddr: 0x315C, symSize: 0x17 }
+  - { offset: 0xC0752, size: 0x8, addend: 0x0, symName: '-[iCarousel setPerspective:]', symObjAddr: 0x603, symBinAddr: 0x3173, symSize: 0x1E }
+  - { offset: 0xC07D1, size: 0x8, addend: 0x0, symName: '-[iCarousel setViewpointOffset:]', symObjAddr: 0x621, symBinAddr: 0x3191, symSize: 0x41 }
+  - { offset: 0xC084B, size: 0x8, addend: 0x0, symName: '-[iCarousel setContentOffset:]', symObjAddr: 0x662, symBinAddr: 0x31D2, symSize: 0x41 }
+  - { offset: 0xC08C5, size: 0x8, addend: 0x0, symName: '-[iCarousel setAutoscroll:]', symObjAddr: 0x6A3, symBinAddr: 0x3213, symSize: 0x2C }
+  - { offset: 0xC0912, size: 0x8, addend: 0x0, symName: '-[iCarousel pushAnimationState:]', symObjAddr: 0x6CF, symBinAddr: 0x323F, symSize: 0x3E }
+  - { offset: 0xC096B, size: 0x8, addend: 0x0, symName: '-[iCarousel popAnimationState]', symObjAddr: 0x70D, symBinAddr: 0x327D, symSize: 0x19 }
+  - { offset: 0xC09A7, size: 0x8, addend: 0x0, symName: '-[iCarousel indexesForVisibleItems]', symObjAddr: 0x726, symBinAddr: 0x3296, symSize: 0x62 }
+  - { offset: 0xC0A0B, size: 0x8, addend: 0x0, symName: '-[iCarousel visibleItemViews]', symObjAddr: 0x788, symBinAddr: 0x32F8, symSize: 0x92 }
+  - { offset: 0xC0AA0, size: 0x8, addend: 0x0, symName: '-[iCarousel itemViewAtIndex:]', symObjAddr: 0x81A, symBinAddr: 0x338A, symSize: 0x6E }
+  - { offset: 0xC0B15, size: 0x8, addend: 0x0, symName: '-[iCarousel currentItemView]', symObjAddr: 0x888, symBinAddr: 0x33F8, symSize: 0x31 }
+  - { offset: 0xC0B6E, size: 0x8, addend: 0x0, symName: '-[iCarousel indexOfItemView:]', symObjAddr: 0x8B9, symBinAddr: 0x3429, symSize: 0xF2 }
+  - { offset: 0xC0C71, size: 0x8, addend: 0x0, symName: '-[iCarousel indexOfItemViewOrSubview:]', symObjAddr: 0x9AB, symBinAddr: 0x351B, symSize: 0xD6 }
+  - { offset: 0xC0D54, size: 0x8, addend: 0x0, symName: '-[iCarousel itemViewAtPoint:]', symObjAddr: 0xA81, symBinAddr: 0x35F1, symSize: 0x27E }
+  - { offset: 0xC0EDD, size: 0x8, addend: 0x0, symName: _compareViewDepth, symObjAddr: 0xCFF, symBinAddr: 0x386F, symSize: 0x3A3 }
+  - { offset: 0xC1156, size: 0x8, addend: 0x0, symName: '-[iCarousel setItemView:forIndex:]', symObjAddr: 0x10A2, symBinAddr: 0x3C12, symSize: 0x87 }
+  - { offset: 0xC1208, size: 0x8, addend: 0x0, symName: '-[iCarousel removeViewAtIndex:]', symObjAddr: 0x1129, symBinAddr: 0x3C99, symSize: 0x2D6 }
+  - { offset: 0xC13C6, size: 0x8, addend: 0x0, symName: '-[iCarousel insertView:atIndex:]', symObjAddr: 0x13FF, symBinAddr: 0x3F6F, symSize: 0x2D9 }
+  - { offset: 0xC15C6, size: 0x8, addend: 0x0, symName: '-[iCarousel alphaForItemWithOffset:]', symObjAddr: 0x16D8, symBinAddr: 0x4248, symSize: 0x120 }
+  - { offset: 0xC1720, size: 0x8, addend: 0x0, symName: '-[iCarousel valueForOption:withDefault:]', symObjAddr: 0x17F8, symBinAddr: 0x4368, symSize: 0x83 }
+  - { offset: 0xC1806, size: 0x8, addend: 0x0, symName: '-[iCarousel transformForItemViewWithOffset:]', symObjAddr: 0x187B, symBinAddr: 0x43EB, symSize: 0x14D9 }
+  - { offset: 0xC1F61, size: 0x8, addend: 0x0, symName: '-[iCarousel depthSortViews]', symObjAddr: 0x2D54, symBinAddr: 0x58C4, symSize: 0x1EF }
+  - { offset: 0xC2058, size: 0x8, addend: 0x0, symName: '-[iCarousel offsetForItemAtIndex:]', symObjAddr: 0x2F43, symBinAddr: 0x5AB3, symSize: 0x69 }
+  - { offset: 0xC20AE, size: 0x8, addend: 0x0, symName: '-[iCarousel containView:]', symObjAddr: 0x2FAC, symBinAddr: 0x5B1C, symSize: 0x2AE }
+  - { offset: 0xC21A8, size: 0x8, addend: 0x0, symName: '-[iCarousel transformItemView:atIndex:]', symObjAddr: 0x325A, symBinAddr: 0x5DCA, symSize: 0x58D }
+  - { offset: 0xC24A9, size: 0x8, addend: 0x0, symName: '-[iCarousel layoutSubviews]', symObjAddr: 0x37E7, symBinAddr: 0x6357, symSize: 0x86 }
+  - { offset: 0xC24FD, size: 0x8, addend: 0x0, symName: '-[iCarousel transformItemViews]', symObjAddr: 0x386D, symBinAddr: 0x63DD, symSize: 0x1CF }
+  - { offset: 0xC261E, size: 0x8, addend: 0x0, symName: '-[iCarousel updateItemWidth]', symObjAddr: 0x3A3C, symBinAddr: 0x65AC, symSize: 0xD3 }
+  - { offset: 0xC26BE, size: 0x8, addend: 0x0, symName: '-[iCarousel updateNumberOfVisibleItems]', symObjAddr: 0x3B0F, symBinAddr: 0x667F, symSize: 0x351 }
+  - { offset: 0xC2993, size: 0x8, addend: 0x0, symName: '-[iCarousel circularCarouselItemCount]', symObjAddr: 0x3E60, symBinAddr: 0x69D0, symSize: 0x134 }
+  - { offset: 0xC2AF3, size: 0x8, addend: 0x0, symName: '-[iCarousel layOutItemViews]', symObjAddr: 0x3F94, symBinAddr: 0x6B04, symSize: 0x270 }
+  - { offset: 0xC2C21, size: 0x8, addend: 0x0, symName: '-[iCarousel queueItemView:]', symObjAddr: 0x4204, symBinAddr: 0x6D74, symSize: 0x24 }
+  - { offset: 0xC2C70, size: 0x8, addend: 0x0, symName: '-[iCarousel queuePlaceholderView:]', symObjAddr: 0x4228, symBinAddr: 0x6D98, symSize: 0x24 }
+  - { offset: 0xC2CBF, size: 0x8, addend: 0x0, symName: '-[iCarousel dequeueItemView]', symObjAddr: 0x424C, symBinAddr: 0x6DBC, symSize: 0x5B }
+  - { offset: 0xC2D28, size: 0x8, addend: 0x0, symName: '-[iCarousel dequeuePlaceholderView]', symObjAddr: 0x42A7, symBinAddr: 0x6E17, symSize: 0x5B }
+  - { offset: 0xC2D91, size: 0x8, addend: 0x0, symName: '-[iCarousel loadViewAtIndex:withContainerView:]', symObjAddr: 0x4302, symBinAddr: 0x6E72, symSize: 0x54D }
+  - { offset: 0xC3078, size: 0x8, addend: 0x0, symName: '-[iCarousel loadViewAtIndex:]', symObjAddr: 0x484F, symBinAddr: 0x73BF, symSize: 0x14 }
+  - { offset: 0xC30E0, size: 0x8, addend: 0x0, symName: '-[iCarousel loadUnloadViews]', symObjAddr: 0x4863, symBinAddr: 0x73D3, symSize: 0x623 }
+  - { offset: 0xC350B, size: 0x8, addend: 0x0, symName: '-[iCarousel reloadData]', symObjAddr: 0x4E86, symBinAddr: 0x79F6, symSize: 0x32F }
+  - { offset: 0xC371A, size: 0x8, addend: 0x0, symName: '-[iCarousel clampedIndex:]', symObjAddr: 0x51B5, symBinAddr: 0x7D25, symSize: 0x84 }
+  - { offset: 0xC380D, size: 0x8, addend: 0x0, symName: '-[iCarousel clampedOffset:]', symObjAddr: 0x5239, symBinAddr: 0x7DA9, symSize: 0x89 }
+  - { offset: 0xC3920, size: 0x8, addend: 0x0, symName: '-[iCarousel currentItemIndex]', symObjAddr: 0x52C2, symBinAddr: 0x7E32, symSize: 0x35 }
+  - { offset: 0xC3983, size: 0x8, addend: 0x0, symName: '-[iCarousel minScrollDistanceFromIndex:toIndex:]', symObjAddr: 0x52F7, symBinAddr: 0x7E67, symSize: 0x60 }
+  - { offset: 0xC3A98, size: 0x8, addend: 0x0, symName: '-[iCarousel minScrollDistanceFromOffset:toOffset:]', symObjAddr: 0x5357, symBinAddr: 0x7EC7, symSize: 0x92 }
+  - { offset: 0xC3BB9, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollByOffset:duration:]', symObjAddr: 0x53E9, symBinAddr: 0x7F59, symSize: 0x12F }
+  - { offset: 0xC3C91, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollToOffset:duration:]', symObjAddr: 0x5518, symBinAddr: 0x8088, symSize: 0x4F }
+  - { offset: 0xC3D10, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollByNumberOfItems:duration:]', symObjAddr: 0x5567, symBinAddr: 0x80D7, symSize: 0xD1 }
+  - { offset: 0xC3E11, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollToItemAtIndex:duration:]', symObjAddr: 0x5638, symBinAddr: 0x81A8, symSize: 0x1D }
+  - { offset: 0xC3E80, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollToItemAtIndex:animated:]', symObjAddr: 0x5655, symBinAddr: 0x81C5, symSize: 0x23 }
+  - { offset: 0xC3EE8, size: 0x8, addend: 0x0, symName: '-[iCarousel removeItemAtIndex:animated:]', symObjAddr: 0x5678, symBinAddr: 0x81E8, symSize: 0x35D }
+  - { offset: 0xC41FE, size: 0x8, addend: 0x0, symName: '-[iCarousel insertItemAtIndex:animated:]', symObjAddr: 0x59D5, symBinAddr: 0x8545, symSize: 0x1EB }
+  - { offset: 0xC43A8, size: 0x8, addend: 0x0, symName: '-[iCarousel reloadItemAtIndex:animated:]', symObjAddr: 0x5BC0, symBinAddr: 0x8730, symSize: 0x156 }
+  - { offset: 0xC4521, size: 0x8, addend: 0x0, symName: '-[iCarousel startAnimation]', symObjAddr: 0x5D16, symBinAddr: 0x8886, symSize: 0x115 }
+  - { offset: 0xC45E9, size: 0x8, addend: 0x0, symName: '-[iCarousel stopAnimation]', symObjAddr: 0x5E2B, symBinAddr: 0x899B, symSize: 0x38 }
+  - { offset: 0xC4635, size: 0x8, addend: 0x0, symName: '-[iCarousel decelerationDistance]', symObjAddr: 0x5E63, symBinAddr: 0x89D3, symSize: 0x42 }
+  - { offset: 0xC4678, size: 0x8, addend: 0x0, symName: '-[iCarousel shouldDecelerate]', symObjAddr: 0x5EA5, symBinAddr: 0x8A15, symSize: 0x47 }
+  - { offset: 0xC46F1, size: 0x8, addend: 0x0, symName: '-[iCarousel shouldScroll]', symObjAddr: 0x5EEC, symBinAddr: 0x8A5C, symSize: 0x70 }
+  - { offset: 0xC476A, size: 0x8, addend: 0x0, symName: '-[iCarousel startDecelerating]', symObjAddr: 0x5F5C, symBinAddr: 0x8ACC, symSize: 0x19C }
+  - { offset: 0xC48E7, size: 0x8, addend: 0x0, symName: '-[iCarousel easeInOut:]', symObjAddr: 0x60F8, symBinAddr: 0x8C68, symSize: 0x58 }
+  - { offset: 0xC4988, size: 0x8, addend: 0x0, symName: '-[iCarousel step]', symObjAddr: 0x6150, symBinAddr: 0x8CC0, symSize: 0x58F }
+  - { offset: 0xC4EE6, size: 0x8, addend: 0x0, symName: '-[iCarousel didMoveToSuperview]', symObjAddr: 0x66DF, symBinAddr: 0x924F, symSize: 0x5C }
+  - { offset: 0xC4F3E, size: 0x8, addend: 0x0, symName: '-[iCarousel didScroll]', symObjAddr: 0x673B, symBinAddr: 0x92AB, symSize: 0x282 }
+  - { offset: 0xC5196, size: 0x8, addend: 0x0, symName: '-[iCarousel viewOrSuperviewIndex:]', symObjAddr: 0x69BD, symBinAddr: 0x952D, symSize: 0xA1 }
+  - { offset: 0xC5268, size: 0x8, addend: 0x0, symName: '-[iCarousel viewOrSuperview:implementsSelector:]', symObjAddr: 0x6A5E, symBinAddr: 0x95CE, symSize: 0x14C }
+  - { offset: 0xC545B, size: 0x8, addend: 0x0, symName: '-[iCarousel viewOrSuperview:ofClass:]', symObjAddr: 0x6BAA, symBinAddr: 0x971A, symSize: 0xD5 }
+  - { offset: 0xC5536, size: 0x8, addend: 0x0, symName: '-[iCarousel gestureRecognizer:shouldReceiveTouch:]', symObjAddr: 0x6C7F, symBinAddr: 0x97EF, symSize: 0x48E }
+  - { offset: 0xC5842, size: 0x8, addend: 0x0, symName: '-[iCarousel gestureRecognizerShouldBegin:]', symObjAddr: 0x710D, symBinAddr: 0x9C7D, symSize: 0xA3 }
+  - { offset: 0xC5910, size: 0x8, addend: 0x0, symName: '-[iCarousel didTap:]', symObjAddr: 0x71B0, symBinAddr: 0x9D20, symSize: 0x1FF }
+  - { offset: 0xC5ADC, size: 0x8, addend: 0x0, symName: '-[iCarousel didPan:]', symObjAddr: 0x73AF, symBinAddr: 0x9F1F, symSize: 0x4E6 }
+  - { offset: 0xC5E96, size: 0x8, addend: 0x0, symName: '-[iCarousel dataSource]', symObjAddr: 0x7895, symBinAddr: 0xA405, symSize: 0x19 }
+  - { offset: 0xC5ECD, size: 0x8, addend: 0x0, symName: '-[iCarousel delegate]', symObjAddr: 0x78AE, symBinAddr: 0xA41E, symSize: 0x19 }
+  - { offset: 0xC5F04, size: 0x8, addend: 0x0, symName: '-[iCarousel type]', symObjAddr: 0x78C7, symBinAddr: 0xA437, symSize: 0x11 }
+  - { offset: 0xC5F39, size: 0x8, addend: 0x0, symName: '-[iCarousel perspective]', symObjAddr: 0x78D8, symBinAddr: 0xA448, symSize: 0x12 }
+  - { offset: 0xC5F6E, size: 0x8, addend: 0x0, symName: '-[iCarousel decelerationRate]', symObjAddr: 0x78EA, symBinAddr: 0xA45A, symSize: 0x12 }
+  - { offset: 0xC5FA3, size: 0x8, addend: 0x0, symName: '-[iCarousel setDecelerationRate:]', symObjAddr: 0x78FC, symBinAddr: 0xA46C, symSize: 0x12 }
+  - { offset: 0xC5FE0, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollSpeed]', symObjAddr: 0x790E, symBinAddr: 0xA47E, symSize: 0x12 }
+  - { offset: 0xC6015, size: 0x8, addend: 0x0, symName: '-[iCarousel setScrollSpeed:]', symObjAddr: 0x7920, symBinAddr: 0xA490, symSize: 0x12 }
+  - { offset: 0xC6052, size: 0x8, addend: 0x0, symName: '-[iCarousel bounceDistance]', symObjAddr: 0x7932, symBinAddr: 0xA4A2, symSize: 0x12 }
+  - { offset: 0xC6087, size: 0x8, addend: 0x0, symName: '-[iCarousel setBounceDistance:]', symObjAddr: 0x7944, symBinAddr: 0xA4B4, symSize: 0x12 }
+  - { offset: 0xC60C4, size: 0x8, addend: 0x0, symName: '-[iCarousel isScrollEnabled]', symObjAddr: 0x7956, symBinAddr: 0xA4C6, symSize: 0x10 }
+  - { offset: 0xC60F9, size: 0x8, addend: 0x0, symName: '-[iCarousel setScrollEnabled:]', symObjAddr: 0x7966, symBinAddr: 0xA4D6, symSize: 0x10 }
+  - { offset: 0xC6136, size: 0x8, addend: 0x0, symName: '-[iCarousel isPagingEnabled]', symObjAddr: 0x7976, symBinAddr: 0xA4E6, symSize: 0x10 }
+  - { offset: 0xC616B, size: 0x8, addend: 0x0, symName: '-[iCarousel setPagingEnabled:]', symObjAddr: 0x7986, symBinAddr: 0xA4F6, symSize: 0x10 }
+  - { offset: 0xC61A8, size: 0x8, addend: 0x0, symName: '-[iCarousel isVertical]', symObjAddr: 0x7996, symBinAddr: 0xA506, symSize: 0x10 }
+  - { offset: 0xC61DD, size: 0x8, addend: 0x0, symName: '-[iCarousel isWrapEnabled]', symObjAddr: 0x79A6, symBinAddr: 0xA516, symSize: 0x10 }
+  - { offset: 0xC6212, size: 0x8, addend: 0x0, symName: '-[iCarousel setWrapEnabled:]', symObjAddr: 0x79B6, symBinAddr: 0xA526, symSize: 0x10 }
+  - { offset: 0xC624F, size: 0x8, addend: 0x0, symName: '-[iCarousel bounces]', symObjAddr: 0x79C6, symBinAddr: 0xA536, symSize: 0x10 }
+  - { offset: 0xC6284, size: 0x8, addend: 0x0, symName: '-[iCarousel setBounces:]', symObjAddr: 0x79D6, symBinAddr: 0xA546, symSize: 0x10 }
+  - { offset: 0xC62C1, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollOffset]', symObjAddr: 0x79E6, symBinAddr: 0xA556, symSize: 0x12 }
+  - { offset: 0xC62F6, size: 0x8, addend: 0x0, symName: '-[iCarousel offsetMultiplier]', symObjAddr: 0x79F8, symBinAddr: 0xA568, symSize: 0x12 }
+  - { offset: 0xC632B, size: 0x8, addend: 0x0, symName: '-[iCarousel setOffsetMultiplier:]', symObjAddr: 0x7A0A, symBinAddr: 0xA57A, symSize: 0x12 }
+  - { offset: 0xC6368, size: 0x8, addend: 0x0, symName: '-[iCarousel contentOffset]', symObjAddr: 0x7A1C, symBinAddr: 0xA58C, symSize: 0x18 }
+  - { offset: 0xC639D, size: 0x8, addend: 0x0, symName: '-[iCarousel viewpointOffset]', symObjAddr: 0x7A34, symBinAddr: 0xA5A4, symSize: 0x18 }
+  - { offset: 0xC63D2, size: 0x8, addend: 0x0, symName: '-[iCarousel numberOfItems]', symObjAddr: 0x7A4C, symBinAddr: 0xA5BC, symSize: 0x11 }
+  - { offset: 0xC6407, size: 0x8, addend: 0x0, symName: '-[iCarousel numberOfPlaceholders]', symObjAddr: 0x7A5D, symBinAddr: 0xA5CD, symSize: 0x11 }
+  - { offset: 0xC643C, size: 0x8, addend: 0x0, symName: '-[iCarousel numberOfVisibleItems]', symObjAddr: 0x7A6E, symBinAddr: 0xA5DE, symSize: 0x11 }
+  - { offset: 0xC6471, size: 0x8, addend: 0x0, symName: '-[iCarousel setNumberOfVisibleItems:]', symObjAddr: 0x7A7F, symBinAddr: 0xA5EF, symSize: 0x11 }
+  - { offset: 0xC64AE, size: 0x8, addend: 0x0, symName: '-[iCarousel itemWidth]', symObjAddr: 0x7A90, symBinAddr: 0xA600, symSize: 0x12 }
+  - { offset: 0xC64E3, size: 0x8, addend: 0x0, symName: '-[iCarousel setItemWidth:]', symObjAddr: 0x7AA2, symBinAddr: 0xA612, symSize: 0x12 }
+  - { offset: 0xC6520, size: 0x8, addend: 0x0, symName: '-[iCarousel contentView]', symObjAddr: 0x7AB4, symBinAddr: 0xA624, symSize: 0x11 }
+  - { offset: 0xC6555, size: 0x8, addend: 0x0, symName: '-[iCarousel setContentView:]', symObjAddr: 0x7AC5, symBinAddr: 0xA635, symSize: 0x14 }
+  - { offset: 0xC6596, size: 0x8, addend: 0x0, symName: '-[iCarousel toggle]', symObjAddr: 0x7AD9, symBinAddr: 0xA649, symSize: 0x12 }
+  - { offset: 0xC65CB, size: 0x8, addend: 0x0, symName: '-[iCarousel autoscroll]', symObjAddr: 0x7AEB, symBinAddr: 0xA65B, symSize: 0x12 }
+  - { offset: 0xC6600, size: 0x8, addend: 0x0, symName: '-[iCarousel stopAtItemBoundary]', symObjAddr: 0x7AFD, symBinAddr: 0xA66D, symSize: 0x10 }
+  - { offset: 0xC6635, size: 0x8, addend: 0x0, symName: '-[iCarousel setStopAtItemBoundary:]', symObjAddr: 0x7B0D, symBinAddr: 0xA67D, symSize: 0x10 }
+  - { offset: 0xC6672, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollToItemBoundary]', symObjAddr: 0x7B1D, symBinAddr: 0xA68D, symSize: 0x10 }
+  - { offset: 0xC66A7, size: 0x8, addend: 0x0, symName: '-[iCarousel setScrollToItemBoundary:]', symObjAddr: 0x7B2D, symBinAddr: 0xA69D, symSize: 0x10 }
+  - { offset: 0xC66E4, size: 0x8, addend: 0x0, symName: '-[iCarousel ignorePerpendicularSwipes]', symObjAddr: 0x7B3D, symBinAddr: 0xA6AD, symSize: 0x10 }
+  - { offset: 0xC6719, size: 0x8, addend: 0x0, symName: '-[iCarousel setIgnorePerpendicularSwipes:]', symObjAddr: 0x7B4D, symBinAddr: 0xA6BD, symSize: 0x10 }
+  - { offset: 0xC6756, size: 0x8, addend: 0x0, symName: '-[iCarousel centerItemWhenSelected]', symObjAddr: 0x7B5D, symBinAddr: 0xA6CD, symSize: 0x10 }
+  - { offset: 0xC678B, size: 0x8, addend: 0x0, symName: '-[iCarousel setCenterItemWhenSelected:]', symObjAddr: 0x7B6D, symBinAddr: 0xA6DD, symSize: 0x10 }
+  - { offset: 0xC67C8, size: 0x8, addend: 0x0, symName: '-[iCarousel isDragging]', symObjAddr: 0x7B7D, symBinAddr: 0xA6ED, symSize: 0x10 }
+  - { offset: 0xC67FD, size: 0x8, addend: 0x0, symName: '-[iCarousel setDragging:]', symObjAddr: 0x7B8D, symBinAddr: 0xA6FD, symSize: 0x10 }
+  - { offset: 0xC683A, size: 0x8, addend: 0x0, symName: '-[iCarousel isDecelerating]', symObjAddr: 0x7B9D, symBinAddr: 0xA70D, symSize: 0x10 }
+  - { offset: 0xC686F, size: 0x8, addend: 0x0, symName: '-[iCarousel setDecelerating:]', symObjAddr: 0x7BAD, symBinAddr: 0xA71D, symSize: 0x10 }
+  - { offset: 0xC68AC, size: 0x8, addend: 0x0, symName: '-[iCarousel isScrolling]', symObjAddr: 0x7BBD, symBinAddr: 0xA72D, symSize: 0x10 }
+  - { offset: 0xC68E1, size: 0x8, addend: 0x0, symName: '-[iCarousel setScrolling:]', symObjAddr: 0x7BCD, symBinAddr: 0xA73D, symSize: 0x10 }
+  - { offset: 0xC691E, size: 0x8, addend: 0x0, symName: '-[iCarousel itemViews]', symObjAddr: 0x7BDD, symBinAddr: 0xA74D, symSize: 0x11 }
+  - { offset: 0xC6953, size: 0x8, addend: 0x0, symName: '-[iCarousel setItemViews:]', symObjAddr: 0x7BEE, symBinAddr: 0xA75E, symSize: 0x14 }
+  - { offset: 0xC6994, size: 0x8, addend: 0x0, symName: '-[iCarousel itemViewPool]', symObjAddr: 0x7C02, symBinAddr: 0xA772, symSize: 0x11 }
+  - { offset: 0xC69C9, size: 0x8, addend: 0x0, symName: '-[iCarousel setItemViewPool:]', symObjAddr: 0x7C13, symBinAddr: 0xA783, symSize: 0x14 }
+  - { offset: 0xC6A0A, size: 0x8, addend: 0x0, symName: '-[iCarousel placeholderViewPool]', symObjAddr: 0x7C27, symBinAddr: 0xA797, symSize: 0x11 }
+  - { offset: 0xC6A3F, size: 0x8, addend: 0x0, symName: '-[iCarousel setPlaceholderViewPool:]', symObjAddr: 0x7C38, symBinAddr: 0xA7A8, symSize: 0x14 }
+  - { offset: 0xC6A80, size: 0x8, addend: 0x0, symName: '-[iCarousel previousScrollOffset]', symObjAddr: 0x7C4C, symBinAddr: 0xA7BC, symSize: 0x12 }
+  - { offset: 0xC6AB5, size: 0x8, addend: 0x0, symName: '-[iCarousel setPreviousScrollOffset:]', symObjAddr: 0x7C5E, symBinAddr: 0xA7CE, symSize: 0x12 }
+  - { offset: 0xC6AF2, size: 0x8, addend: 0x0, symName: '-[iCarousel previousItemIndex]', symObjAddr: 0x7C70, symBinAddr: 0xA7E0, symSize: 0x11 }
+  - { offset: 0xC6B27, size: 0x8, addend: 0x0, symName: '-[iCarousel setPreviousItemIndex:]', symObjAddr: 0x7C81, symBinAddr: 0xA7F1, symSize: 0x11 }
+  - { offset: 0xC6B64, size: 0x8, addend: 0x0, symName: '-[iCarousel numberOfPlaceholdersToShow]', symObjAddr: 0x7C92, symBinAddr: 0xA802, symSize: 0x11 }
+  - { offset: 0xC6B99, size: 0x8, addend: 0x0, symName: '-[iCarousel setNumberOfPlaceholdersToShow:]', symObjAddr: 0x7CA3, symBinAddr: 0xA813, symSize: 0x11 }
+  - { offset: 0xC6BD6, size: 0x8, addend: 0x0, symName: '-[iCarousel startOffset]', symObjAddr: 0x7CB4, symBinAddr: 0xA824, symSize: 0x12 }
+  - { offset: 0xC6C0B, size: 0x8, addend: 0x0, symName: '-[iCarousel setStartOffset:]', symObjAddr: 0x7CC6, symBinAddr: 0xA836, symSize: 0x12 }
+  - { offset: 0xC6C48, size: 0x8, addend: 0x0, symName: '-[iCarousel endOffset]', symObjAddr: 0x7CD8, symBinAddr: 0xA848, symSize: 0x12 }
+  - { offset: 0xC6C7D, size: 0x8, addend: 0x0, symName: '-[iCarousel setEndOffset:]', symObjAddr: 0x7CEA, symBinAddr: 0xA85A, symSize: 0x12 }
+  - { offset: 0xC6CBA, size: 0x8, addend: 0x0, symName: '-[iCarousel scrollDuration]', symObjAddr: 0x7CFC, symBinAddr: 0xA86C, symSize: 0x12 }
+  - { offset: 0xC6CEF, size: 0x8, addend: 0x0, symName: '-[iCarousel setScrollDuration:]', symObjAddr: 0x7D0E, symBinAddr: 0xA87E, symSize: 0x12 }
+  - { offset: 0xC6D2C, size: 0x8, addend: 0x0, symName: '-[iCarousel startTime]', symObjAddr: 0x7D20, symBinAddr: 0xA890, symSize: 0x12 }
+  - { offset: 0xC6D61, size: 0x8, addend: 0x0, symName: '-[iCarousel setStartTime:]', symObjAddr: 0x7D32, symBinAddr: 0xA8A2, symSize: 0x12 }
+  - { offset: 0xC6D9E, size: 0x8, addend: 0x0, symName: '-[iCarousel lastTime]', symObjAddr: 0x7D44, symBinAddr: 0xA8B4, symSize: 0x12 }
+  - { offset: 0xC6DD3, size: 0x8, addend: 0x0, symName: '-[iCarousel setLastTime:]', symObjAddr: 0x7D56, symBinAddr: 0xA8C6, symSize: 0x12 }
+  - { offset: 0xC6E10, size: 0x8, addend: 0x0, symName: '-[iCarousel startVelocity]', symObjAddr: 0x7D68, symBinAddr: 0xA8D8, symSize: 0x12 }
+  - { offset: 0xC6E45, size: 0x8, addend: 0x0, symName: '-[iCarousel setStartVelocity:]', symObjAddr: 0x7D7A, symBinAddr: 0xA8EA, symSize: 0x12 }
+  - { offset: 0xC6E82, size: 0x8, addend: 0x0, symName: '-[iCarousel timer]', symObjAddr: 0x7D8C, symBinAddr: 0xA8FC, symSize: 0x11 }
+  - { offset: 0xC6EB7, size: 0x8, addend: 0x0, symName: '-[iCarousel setTimer:]', symObjAddr: 0x7D9D, symBinAddr: 0xA90D, symSize: 0x14 }
+  - { offset: 0xC6EF8, size: 0x8, addend: 0x0, symName: '-[iCarousel previousTranslation]', symObjAddr: 0x7DB1, symBinAddr: 0xA921, symSize: 0x12 }
+  - { offset: 0xC6F2D, size: 0x8, addend: 0x0, symName: '-[iCarousel setPreviousTranslation:]', symObjAddr: 0x7DC3, symBinAddr: 0xA933, symSize: 0x12 }
+  - { offset: 0xC6F6A, size: 0x8, addend: 0x0, symName: '-[iCarousel didDrag]', symObjAddr: 0x7DD5, symBinAddr: 0xA945, symSize: 0x10 }
+  - { offset: 0xC6F9F, size: 0x8, addend: 0x0, symName: '-[iCarousel setDidDrag:]', symObjAddr: 0x7DE5, symBinAddr: 0xA955, symSize: 0x10 }
+  - { offset: 0xC6FDC, size: 0x8, addend: 0x0, symName: '-[iCarousel toggleTime]', symObjAddr: 0x7DF5, symBinAddr: 0xA965, symSize: 0x12 }
+  - { offset: 0xC7011, size: 0x8, addend: 0x0, symName: '-[iCarousel setToggleTime:]', symObjAddr: 0x7E07, symBinAddr: 0xA977, symSize: 0x12 }
+  - { offset: 0xC704E, size: 0x8, addend: 0x0, symName: '-[iCarousel .cxx_destruct]', symObjAddr: 0x7E19, symBinAddr: 0xA989, symSize: 0x82 }
+  - { offset: 0xC712A, size: 0x8, addend: 0x0, symName: '+[QGNotificationContentViewController initialize]', symObjAddr: 0x0, symBinAddr: 0xAA0B, symSize: 0x31A }
+  - { offset: 0xC7144, size: 0x8, addend: 0x0, symName: _appGroupInPlist, symObjAddr: 0x83F8, symBinAddr: 0x2F570, symSize: 0x0 }
+  - { offset: 0xC74A2, size: 0x8, addend: 0x0, symName: '+[QGNotificationContentViewController initialize]', symObjAddr: 0x0, symBinAddr: 0xAA0B, symSize: 0x31A }
+  - { offset: 0xC7725, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController viewDidLoad]', symObjAddr: 0x31A, symBinAddr: 0xAD25, symSize: 0x7F2 }
+  - { offset: 0xC7E2B, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController didReceiveNotification:]', symObjAddr: 0xB0C, symBinAddr: 0xB517, symSize: 0x80 }
+  - { offset: 0xC7EBF, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController didReceiveNotificationResponse:completionHandler:]', symObjAddr: 0xB8C, symBinAddr: 0xB597, symSize: 0xBF }
+  - { offset: 0xC7FCD, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController numberOfItemsInCarousel:]', symObjAddr: 0xC4B, symBinAddr: 0xB656, symSize: 0x85 }
+  - { offset: 0xC806D, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController carousel:viewForItemAtIndex:reusingView:]', symObjAddr: 0xCD0, symBinAddr: 0xB6DB, symSize: 0xAB }
+  - { offset: 0xC814D, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController carousel:valueForOption:withDefault:]', symObjAddr: 0xD7B, symBinAddr: 0xB786, symSize: 0x94 }
+  - { offset: 0xC821D, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController carouselItemWidth:]', symObjAddr: 0xE0F, symBinAddr: 0xB81A, symSize: 0x89 }
+  - { offset: 0xC82BD, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController carousel:didSelectItemAtIndex:]', symObjAddr: 0xE98, symBinAddr: 0xB8A3, symSize: 0xA4 }
+  - { offset: 0xC8395, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController carouselDidEndDragging:willDecelerate:]', symObjAddr: 0xF3C, symBinAddr: 0xB947, symSize: 0x80 }
+  - { offset: 0xC8440, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController carousel]', symObjAddr: 0xFBC, symBinAddr: 0xB9C7, symSize: 0x11 }
+  - { offset: 0xC8475, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController setCarousel:]', symObjAddr: 0xFCD, symBinAddr: 0xB9D8, symSize: 0x14 }
+  - { offset: 0xC84B6, size: 0x8, addend: 0x0, symName: '-[QGNotificationContentViewController .cxx_destruct]', symObjAddr: 0xFE1, symBinAddr: 0xB9EC, symSize: 0x13 }
+  - { offset: 0xC8697, size: 0x8, addend: 0x0, symName: '+[QGNotificationEvents instance]', symObjAddr: 0x0, symBinAddr: 0xB9FF, symSize: 0x11 }
+  - { offset: 0xC86B1, size: 0x8, addend: 0x0, symName: _instance, symObjAddr: 0xAD00, symBinAddr: 0x2F578, symSize: 0x0 }
+  - { offset: 0xC86FB, size: 0x8, addend: 0x0, symName: _defaults, symObjAddr: 0xAD08, symBinAddr: 0x2F580, symSize: 0x0 }
+  - { offset: 0xC870A, size: 0x8, addend: 0x0, symName: '+[QGNotificationEvents instanceWithAppGroup:]', symObjAddr: 0x11, symBinAddr: 0xBA10, symSize: 0xA8 }
+  - { offset: 0xC8734, size: 0x8, addend: 0x0, symName: '_instanceWithAppGroup:.onceToken', symObjAddr: 0xAD10, symBinAddr: 0x2F588, symSize: 0x0 }
+  - { offset: 0xC87DE, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents logSession]', symObjAddr: 0x16D3, symBinAddr: 0xD0C3, symSize: 0x22 }
+  - { offset: 0xC880A, size: 0x8, addend: 0x0, symName: _logSession.session_, symObjAddr: 0xAD18, symBinAddr: 0x2F590, symSize: 0x0 }
+  - { offset: 0xC8821, size: 0x8, addend: 0x0, symName: _logSession.onceToken, symObjAddr: 0xAD20, symBinAddr: 0x2F598, symSize: 0x0 }
+  - { offset: 0xC8861, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents setUserDefaultsWithAppGroup:]', symObjAddr: 0x1771, symBinAddr: 0xD161, symSize: 0x8A }
+  - { offset: 0xC8889, size: 0x8, addend: 0x0, symName: '_setUserDefaultsWithAppGroup:.onceToken', symObjAddr: 0xAD28, symBinAddr: 0x2F5A0, symSize: 0x0 }
+  - { offset: 0xC8922, size: 0x8, addend: 0x0, symName: '+[QGNotificationEvents instance]', symObjAddr: 0x0, symBinAddr: 0xB9FF, symSize: 0x11 }
+  - { offset: 0xC89A3, size: 0x8, addend: 0x0, symName: '___45+[QGNotificationEvents instanceWithAppGroup:]_block_invoke', symObjAddr: 0xB9, symBinAddr: 0xBAB8, symSize: 0x5D }
+  - { offset: 0xC8A0A, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x116, symBinAddr: 0xBB15, symSize: 0xF }
+  - { offset: 0xC8A3D, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents initWithAppGroup:]', symObjAddr: 0x134, symBinAddr: 0xBB24, symSize: 0x6F }
+  - { offset: 0xC8AF7, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents getBasicDictionary]', symObjAddr: 0x1A3, symBinAddr: 0xBB93, symSize: 0xE3 }
+  - { offset: 0xC8BEE, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents sendDictionary:]', symObjAddr: 0x286, symBinAddr: 0xBC76, symSize: 0x3CE }
+  - { offset: 0xC8F20, size: 0x8, addend: 0x0, symName: '___39-[QGNotificationEvents sendDictionary:]_block_invoke', symObjAddr: 0x654, symBinAddr: 0xC044, symSize: 0xFF }
+  - { offset: 0xC902E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x753, symBinAddr: 0xC143, symSize: 0x25 }
+  - { offset: 0xC906F, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x778, symBinAddr: 0xC168, symSize: 0x25 }
+  - { offset: 0xC90A6, size: 0x8, addend: 0x0, symName: '___39-[QGNotificationEvents sendDictionary:]_block_invoke.92', symObjAddr: 0x79D, symBinAddr: 0xC18D, symSize: 0xE8 }
+  - { offset: 0xC91AC, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents extensionLogEvent:withParameters:withValueToSum:]', symObjAddr: 0x885, symBinAddr: 0xC275, symSize: 0x3A4 }
+  - { offset: 0xC9557, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents trackNotificationReceived:]', symObjAddr: 0xC29, symBinAddr: 0xC619, symSize: 0x14D }
+  - { offset: 0xC9670, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents trackNotificationDisplayed:]', symObjAddr: 0xD76, symBinAddr: 0xC766, symSize: 0x15D }
+  - { offset: 0xC97AB, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents trackCarouselItemClicked:withItem:]', symObjAddr: 0xED3, symBinAddr: 0xC8C3, symSize: 0x147 }
+  - { offset: 0xC9917, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents trackNotificationBrowsed:]', symObjAddr: 0x101A, symBinAddr: 0xCA0A, symSize: 0x14D }
+  - { offset: 0xC9A30, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents trackRichPushOpened:]', symObjAddr: 0x1167, symBinAddr: 0xCB57, symSize: 0x14D }
+  - { offset: 0xC9B49, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents getNotificationIdFor:]', symObjAddr: 0x12B4, symBinAddr: 0xCCA4, symSize: 0x7A }
+  - { offset: 0xC9BC4, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents setViewThroughForNotificationId:]', symObjAddr: 0x132E, symBinAddr: 0xCD1E, symSize: 0x69 }
+  - { offset: 0xC9C5E, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents setClickThroughForNotificationId:]', symObjAddr: 0x1397, symBinAddr: 0xCD87, symSize: 0x69 }
+  - { offset: 0xC9CF8, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents getClickAttributionWindow]', symObjAddr: 0x1400, symBinAddr: 0xCDF0, symSize: 0x70 }
+  - { offset: 0xC9D70, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents isClickThroughAttribution]', symObjAddr: 0x1470, symBinAddr: 0xCE60, symSize: 0xED }
+  - { offset: 0xC9E67, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents getViewThroughAttributionWindow]', symObjAddr: 0x155D, symBinAddr: 0xCF4D, symSize: 0x70 }
+  - { offset: 0xC9EE0, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents isViewThroughAttribution]', symObjAddr: 0x15CD, symBinAddr: 0xCFBD, symSize: 0xED }
+  - { offset: 0xC9FDA, size: 0x8, addend: 0x0, symName: '+[QGNotificationEvents QGEXTCurrentTime]', symObjAddr: 0x16BA, symBinAddr: 0xD0AA, symSize: 0x19 }
+  - { offset: 0xCA01A, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents logSession].cold.1', symObjAddr: 0x1A7A, symBinAddr: 0x1D37F, symSize: 0x18 }
+  - { offset: 0xCA049, size: 0x8, addend: 0x0, symName: '___34-[QGNotificationEvents logSession]_block_invoke', symObjAddr: 0x16F5, symBinAddr: 0xD0E5, symSize: 0x7C }
+  - { offset: 0xCA0D5, size: 0x8, addend: 0x0, symName: '___52-[QGNotificationEvents setUserDefaultsWithAppGroup:]_block_invoke', symObjAddr: 0x17FB, symBinAddr: 0xD1EB, symSize: 0x43 }
+  - { offset: 0xCA12B, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents saveUserDefaultsWithValue:forKey:]', symObjAddr: 0x183E, symBinAddr: 0xD22E, symSize: 0x19 }
+  - { offset: 0xCA196, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents getUserDefaultsForKey:]', symObjAddr: 0x1857, symBinAddr: 0xD247, symSize: 0x19 }
+  - { offset: 0xCA1EE, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents isUserDefaultsForKey:]', symObjAddr: 0x1870, symBinAddr: 0xD260, symSize: 0x3A }
+  - { offset: 0xCA24B, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents removeUserDefaultsForKey:]', symObjAddr: 0x18AA, symBinAddr: 0xD29A, symSize: 0x19 }
+  - { offset: 0xCA29F, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents hasForceTouchCapability]', symObjAddr: 0x18C3, symBinAddr: 0xD2B3, symSize: 0x4B }
+  - { offset: 0xCA314, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents hasRichPushSupport]', symObjAddr: 0x190E, symBinAddr: 0xD2FE, symSize: 0x4B }
+  - { offset: 0xCA389, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents isValidStr:]', symObjAddr: 0x1959, symBinAddr: 0xD349, symSize: 0xF8 }
+  - { offset: 0xCA470, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents appGroup]', symObjAddr: 0x1A51, symBinAddr: 0xD441, symSize: 0xA }
+  - { offset: 0xCA4A5, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents setAppGroup:]', symObjAddr: 0x1A5B, symBinAddr: 0xD44B, symSize: 0xF }
+  - { offset: 0xCA4E4, size: 0x8, addend: 0x0, symName: '-[QGNotificationEvents .cxx_destruct]', symObjAddr: 0x1A6A, symBinAddr: 0xD45A, symSize: 0x10 }
+  - { offset: 0xCA8BB, size: 0x8, addend: 0x0, symName: '+[QGNotificationSdk sharedInstanceWithAppGroup:]', symObjAddr: 0x0, symBinAddr: 0xD46C, symSize: 0xF6 }
+  - { offset: 0xCA8D5, size: 0x8, addend: 0x0, symName: _instance_, symObjAddr: 0x1B340, symBinAddr: 0x2F5A8, symSize: 0x0 }
+  - { offset: 0xCAC76, size: 0x8, addend: 0x0, symName: '+[QGNotificationSdk sharedInstanceWithAppGroup:]', symObjAddr: 0x0, symBinAddr: 0xD46C, symSize: 0xF6 }
+  - { offset: 0xCACA0, size: 0x8, addend: 0x0, symName: '_sharedInstanceWithAppGroup:.token', symObjAddr: 0x1B348, symBinAddr: 0x2F5B0, symSize: 0x0 }
+  - { offset: 0xCAE81, size: 0x8, addend: 0x0, symName: '___48+[QGNotificationSdk sharedInstanceWithAppGroup:]_block_invoke', symObjAddr: 0xF6, symBinAddr: 0xD562, symSize: 0x5D }
+  - { offset: 0xCAEE8, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x162, symBinAddr: 0xD5C2, symSize: 0xF }
+  - { offset: 0xCAF13, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk initWithAppGroup:]', symObjAddr: 0x171, symBinAddr: 0xD5D1, symSize: 0x119 }
+  - { offset: 0xCB01F, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk didReceiveNotificationRequest:withContentHandler:]', symObjAddr: 0x28A, symBinAddr: 0xD6EA, symSize: 0xB64 }
+  - { offset: 0xCBAC3, size: 0x8, addend: 0x0, symName: '___70-[QGNotificationSdk didReceiveNotificationRequest:withContentHandler:]_block_invoke', symObjAddr: 0xDEE, symBinAddr: 0xE24E, symSize: 0xBCB }
+  - { offset: 0xCC42C, size: 0x8, addend: 0x0, symName: _QGMD5HashFromString, symObjAddr: 0x19B9, symBinAddr: 0xEE19, symSize: 0x4C }
+  - { offset: 0xCC487, size: 0x8, addend: 0x0, symName: _QGMD5HashFromData, symObjAddr: 0x2E50, symBinAddr: 0x102B0, symSize: 0x195 }
+  - { offset: 0xCC57B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72s80s88b, symObjAddr: 0x1A05, symBinAddr: 0xEE65, symSize: 0x67 }
+  - { offset: 0xCC5F8, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s80s88s, symObjAddr: 0x1A6C, symBinAddr: 0xEECC, symSize: 0x4F }
+  - { offset: 0xCC677, size: 0x8, addend: 0x0, symName: '___70-[QGNotificationSdk didReceiveNotificationRequest:withContentHandler:]_block_invoke.149', symObjAddr: 0x1ABB, symBinAddr: 0xEF1B, symSize: 0x300 }
+  - { offset: 0xCC9B4, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72s80b, symObjAddr: 0x1DBB, symBinAddr: 0xF21B, symSize: 0x60 }
+  - { offset: 0xCCA25, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s80s, symObjAddr: 0x1E1B, symBinAddr: 0xF27B, symSize: 0x48 }
+  - { offset: 0xCCA98, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk getTypeHintKeyForUNNotificationAttachmentOptions:mimeType:]', symObjAddr: 0x1E63, symBinAddr: 0xF2C3, symSize: 0x170 }
+  - { offset: 0xCCC42, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk handleDownloadSuccessForImageUrl:location:response:localSavedPathMap:mimeTypeMapping:fileManager:]', symObjAddr: 0x1FD3, symBinAddr: 0xF433, symSize: 0x25B }
+  - { offset: 0xCCFAD, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk retryDownloadIfNeededForImageUrl:localSavedPathMap:mimeTypeMapping:group:retryDictionary:]', symObjAddr: 0x222E, symBinAddr: 0xF68E, symSize: 0x169 }
+  - { offset: 0xCD1C7, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk downloadSingleTask:localSavedPathMap:mimeTypeMapping:group:retryDictionary:]', symObjAddr: 0x2397, symBinAddr: 0xF7F7, symSize: 0x205 }
+  - { offset: 0xCD4EA, size: 0x8, addend: 0x0, symName: '___96-[QGNotificationSdk downloadSingleTask:localSavedPathMap:mimeTypeMapping:group:retryDictionary:]_block_invoke', symObjAddr: 0x259C, symBinAddr: 0xF9FC, symSize: 0xD5 }
+  - { offset: 0xCD68B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72s80s, symObjAddr: 0x2671, symBinAddr: 0xFAD1, symSize: 0x48 }
+  - { offset: 0xCD708, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk downloadResourceFor:localSavedPathMap:mimeTypeMapping:completionHandler:]', symObjAddr: 0x26B9, symBinAddr: 0xFB19, symSize: 0x53D }
+  - { offset: 0xCDB6A, size: 0x8, addend: 0x0, symName: '___93-[QGNotificationSdk downloadResourceFor:localSavedPathMap:mimeTypeMapping:completionHandler:]_block_invoke', symObjAddr: 0x2BF6, symBinAddr: 0x10056, symSize: 0x14 }
+  - { offset: 0xCDBBB, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x2C0A, symBinAddr: 0x1006A, symSize: 0x17 }
+  - { offset: 0xCDBE4, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk getFilePathFor:]', symObjAddr: 0x2C21, symBinAddr: 0x10081, symSize: 0x22F }
+  - { offset: 0xCDE40, size: 0x8, addend: 0x0, symName: ___QGMD5HashFromData_block_invoke, symObjAddr: 0x2FE5, symBinAddr: 0x10445, symSize: 0x10 }
+  - { offset: 0xCDEE6, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk viewDidLoadWithCarousel:]', symObjAddr: 0x2FF5, symBinAddr: 0x10455, symSize: 0x68 }
+  - { offset: 0xCDF7A, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk didReceiveNotification:]', symObjAddr: 0x305D, symBinAddr: 0x104BD, symSize: 0x304 }
+  - { offset: 0xCE291, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk didReceiveNotificationResponse:withContext:completionHandler:]', symObjAddr: 0x3361, symBinAddr: 0x107C1, symSize: 0x428 }
+  - { offset: 0xCE6C4, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk numberOfItemsInCarousel:]', symObjAddr: 0x3789, symBinAddr: 0x10BE9, symSize: 0x12 }
+  - { offset: 0xCE76C, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk carousel:viewForItemAtIndex:reusingView:]', symObjAddr: 0x379B, symBinAddr: 0x10BFB, symSize: 0xC0A }
+  - { offset: 0xCF295, size: 0x8, addend: 0x0, symName: '___61-[QGNotificationSdk carousel:viewForItemAtIndex:reusingView:]_block_invoke', symObjAddr: 0x43A5, symBinAddr: 0x11805, symSize: 0x66 }
+  - { offset: 0xCF300, size: 0x8, addend: 0x0, symName: '___61-[QGNotificationSdk carousel:viewForItemAtIndex:reusingView:]_block_invoke_2', symObjAddr: 0x440B, symBinAddr: 0x1186B, symSize: 0x51 }
+  - { offset: 0xCF35F, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk getCarouselCount]', symObjAddr: 0x445C, symBinAddr: 0x118BC, symSize: 0x13D }
+  - { offset: 0xCF4A1, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk carousel:valueForOption:withDefault:]', symObjAddr: 0x4599, symBinAddr: 0x119F9, symSize: 0xD3 }
+  - { offset: 0xCF545, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk carouselItemWidth:]', symObjAddr: 0x466C, symBinAddr: 0x11ACC, symSize: 0x2C }
+  - { offset: 0xCF588, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk carousel:didSelectItemAtIndex:withExtensionContext:]', symObjAddr: 0x4698, symBinAddr: 0x11AF8, symSize: 0x249 }
+  - { offset: 0xCF7FB, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk carouselDidEndDragging:willDecelerate:]', symObjAddr: 0x48E1, symBinAddr: 0x11D41, symSize: 0xBC }
+  - { offset: 0xCF8D5, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk getCarouselType:]', symObjAddr: 0x499D, symBinAddr: 0x11DFD, symSize: 0xA9 }
+  - { offset: 0xCF9A8, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk getContentMode:]', symObjAddr: 0x4A46, symBinAddr: 0x11EA6, symSize: 0x69 }
+  - { offset: 0xCFA45, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk getDeepLinkForNotification:atIndex:]', symObjAddr: 0x4AAF, symBinAddr: 0x11F0F, symSize: 0x17E }
+  - { offset: 0xCFBBD, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk extensionLogEvent:withParameters:withValueToSum:]', symObjAddr: 0x4C2D, symBinAddr: 0x1208D, symSize: 0xA1 }
+  - { offset: 0xCFCD3, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk isAppierPush:]', symObjAddr: 0x4CCE, symBinAddr: 0x1212E, symSize: 0x83 }
+  - { offset: 0xCFD6D, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk imageWithImage:scaledToWidth:]', symObjAddr: 0x4D51, symBinAddr: 0x121B1, symSize: 0xF8 }
+  - { offset: 0xCFF18, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk imageWithImage:scaledToHeight:maxWidth:]', symObjAddr: 0x4E49, symBinAddr: 0x122A9, symSize: 0x108 }
+  - { offset: 0xD00A6, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk calculateSizeForSlider]', symObjAddr: 0x4F51, symBinAddr: 0x123B1, symSize: 0x3E2 }
+  - { offset: 0xD03B3, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk calculateSizeForCarousel]', symObjAddr: 0x5333, symBinAddr: 0x12793, symSize: 0xEF }
+  - { offset: 0xD0480, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setHeightConstraint:]', symObjAddr: 0x5422, symBinAddr: 0x12882, symSize: 0x1D0 }
+  - { offset: 0xD05BC, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setWidhtConstraint:]', symObjAddr: 0x55F2, symBinAddr: 0x12A52, symSize: 0x1D0 }
+  - { offset: 0xD06F8, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk APP_GROUP]', symObjAddr: 0x57C2, symBinAddr: 0x12C22, symSize: 0xA }
+  - { offset: 0xD072D, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setAPP_GROUP:]', symObjAddr: 0x57CC, symBinAddr: 0x12C2C, symSize: 0x11 }
+  - { offset: 0xD076E, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk carousel]', symObjAddr: 0x57DD, symBinAddr: 0x12C3D, symSize: 0x16 }
+  - { offset: 0xD07A5, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setCarousel:]', symObjAddr: 0x57F3, symBinAddr: 0x12C53, symSize: 0x11 }
+  - { offset: 0xD07E6, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk receivedNotification]', symObjAddr: 0x5804, symBinAddr: 0x12C64, symSize: 0xA }
+  - { offset: 0xD081B, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setReceivedNotification:]', symObjAddr: 0x580E, symBinAddr: 0x12C6E, symSize: 0xF }
+  - { offset: 0xD085A, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk isSlider]', symObjAddr: 0x581D, symBinAddr: 0x12C7D, symSize: 0x9 }
+  - { offset: 0xD088F, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setIsSlider:]', symObjAddr: 0x5826, symBinAddr: 0x12C86, symSize: 0x9 }
+  - { offset: 0xD08CC, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk isCustom]', symObjAddr: 0x582F, symBinAddr: 0x12C8F, symSize: 0x9 }
+  - { offset: 0xD0901, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk setIsCustom:]', symObjAddr: 0x5838, symBinAddr: 0x12C98, symSize: 0x9 }
+  - { offset: 0xD093E, size: 0x8, addend: 0x0, symName: '-[QGNotificationSdk .cxx_destruct]', symObjAddr: 0x5841, symBinAddr: 0x12CA1, symSize: 0x31 }
+  - { offset: 0xD10A3, size: 0x8, addend: 0x0, symName: '+[QGNotificationService initialize]', symObjAddr: 0x0, symBinAddr: 0x12CD2, symSize: 0x27E }
+  - { offset: 0xD10BD, size: 0x8, addend: 0x0, symName: _appGroupInPlist, symObjAddr: 0x4310, symBinAddr: 0x2F5B8, symSize: 0x0 }
+  - { offset: 0xD1191, size: 0x8, addend: 0x0, symName: '+[QGNotificationService initialize]', symObjAddr: 0x0, symBinAddr: 0x12CD2, symSize: 0x27E }
+  - { offset: 0xD13D5, size: 0x8, addend: 0x0, symName: '+[QGNotificationService getAppGroup]', symObjAddr: 0x27E, symBinAddr: 0x12F50, symSize: 0x11 }
+  - { offset: 0xD1408, size: 0x8, addend: 0x0, symName: '-[QGNotificationService didReceiveNotificationRequest:withContentHandler:]', symObjAddr: 0x28F, symBinAddr: 0x12F61, symSize: 0x13D }
+  - { offset: 0xD1594, size: 0x8, addend: 0x0, symName: '___74-[QGNotificationService didReceiveNotificationRequest:withContentHandler:]_block_invoke', symObjAddr: 0x3CC, symBinAddr: 0x1309E, symSize: 0xF }
+  - { offset: 0xD15F2, size: 0x8, addend: 0x0, symName: '-[QGNotificationService serviceExtensionTimeWillExpire]', symObjAddr: 0x401, symBinAddr: 0x130AD, symSize: 0x6A }
+  - { offset: 0xD1671, size: 0x8, addend: 0x0, symName: '-[QGNotificationService contentHandler]', symObjAddr: 0x46B, symBinAddr: 0x13117, symSize: 0x11 }
+  - { offset: 0xD16A6, size: 0x8, addend: 0x0, symName: '-[QGNotificationService setContentHandler:]', symObjAddr: 0x47C, symBinAddr: 0x13128, symSize: 0x11 }
+  - { offset: 0xD16E5, size: 0x8, addend: 0x0, symName: '-[QGNotificationService bestAttemptContent]', symObjAddr: 0x48D, symBinAddr: 0x13139, symSize: 0x11 }
+  - { offset: 0xD171A, size: 0x8, addend: 0x0, symName: '-[QGNotificationService setBestAttemptContent:]', symObjAddr: 0x49E, symBinAddr: 0x1314A, symSize: 0x14 }
+  - { offset: 0xD175B, size: 0x8, addend: 0x0, symName: '-[QGNotificationService .cxx_destruct]', symObjAddr: 0x4B2, symBinAddr: 0x1315E, symSize: 0x31 }
+  - { offset: 0xD1959, size: 0x8, addend: 0x0, symName: '+[QGNotificationStorer savePushNotificationWithPayload:]', symObjAddr: 0x0, symBinAddr: 0x1318F, symSize: 0x3BD }
+  - { offset: 0xD196E, size: 0x8, addend: 0x0, symName: '+[QGNotificationStorer savePushNotificationWithPayload:]', symObjAddr: 0x0, symBinAddr: 0x1318F, symSize: 0x3BD }
+  - { offset: 0xD1D99, size: 0x8, addend: 0x0, symName: '+[QGNotificationUtility sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x1354C, symSize: 0x63 }
+  - { offset: 0xD1DB3, size: 0x8, addend: 0x0, symName: _instance_, symObjAddr: 0x32C0, symBinAddr: 0x2F5C0, symSize: 0x0 }
+  - { offset: 0xD1DDF, size: 0x8, addend: 0x0, symName: _appGroup_, symObjAddr: 0x32C8, symBinAddr: 0x2F5C8, symSize: 0x0 }
+  - { offset: 0xD1DEE, size: 0x8, addend: 0x0, symName: '+[QGNotificationUtility sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x1354C, symSize: 0x63 }
+  - { offset: 0xD1E18, size: 0x8, addend: 0x0, symName: _sharedInstance.onceToken, symObjAddr: 0x32D0, symBinAddr: 0x2F5D0, symSize: 0x0 }
+  - { offset: 0xD1E70, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility userDefaults]', symObjAddr: 0xE7, symBinAddr: 0x13633, symSize: 0x22 }
+  - { offset: 0xD1E9A, size: 0x8, addend: 0x0, symName: _userDefaults.defaults_, symObjAddr: 0x32D8, symBinAddr: 0x2F5D8, symSize: 0x0 }
+  - { offset: 0xD1EB0, size: 0x8, addend: 0x0, symName: _userDefaults.onceToken, symObjAddr: 0x32E0, symBinAddr: 0x2F5E0, symSize: 0x0 }
+  - { offset: 0xD1F3E, size: 0x8, addend: 0x0, symName: '___39+[QGNotificationUtility sharedInstance]_block_invoke', symObjAddr: 0x63, symBinAddr: 0x135AF, symSize: 0x54 }
+  - { offset: 0xD1F95, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility setAppGroup:]', symObjAddr: 0xB7, symBinAddr: 0x13603, symSize: 0x30 }
+  - { offset: 0xD1FEC, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility userDefaults].cold.1', symObjAddr: 0x436, symBinAddr: 0x1D397, symSize: 0x18 }
+  - { offset: 0xD201A, size: 0x8, addend: 0x0, symName: '___37-[QGNotificationUtility userDefaults]_block_invoke', symObjAddr: 0x109, symBinAddr: 0x13655, symSize: 0x5D }
+  - { offset: 0xD2065, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility saveUserDefaultsWithValue:forKey:]', symObjAddr: 0x166, symBinAddr: 0x136B2, symSize: 0x8B }
+  - { offset: 0xD214C, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility getUserDefaultsForKey:]', symObjAddr: 0x1F1, symBinAddr: 0x1373D, symSize: 0x7A }
+  - { offset: 0xD21E8, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility isUserDefaultsForKey:]', symObjAddr: 0x26B, symBinAddr: 0x137B7, symSize: 0x83 }
+  - { offset: 0xD2298, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility saveEncodedData:forKey:]', symObjAddr: 0x2EE, symBinAddr: 0x1383A, symSize: 0xA7 }
+  - { offset: 0xD238A, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility getDecodedDataForKey:]', symObjAddr: 0x395, symBinAddr: 0x138E1, symSize: 0x57 }
+  - { offset: 0xD240D, size: 0x8, addend: 0x0, symName: '-[QGNotificationUtility isValidObj:]', symObjAddr: 0x3EC, symBinAddr: 0x13938, symSize: 0x4A }
+  - { offset: 0xD2690, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaSHSCSH4hash4intoys6HasherVz_tFTW', symObjAddr: 0x20, symBinAddr: 0x139B0, symSize: 0x30 }
+  - { offset: 0xD2714, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaSHSCSH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0x50, symBinAddr: 0x139E0, symSize: 0x60 }
+  - { offset: 0xD2783, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyas21_ObjectiveCBridgeableSCsACP016_forceBridgeFromD1C_6resulty01_D5CTypeQz_xSgztFZTW', symObjAddr: 0x110, symBinAddr: 0x13AA0, symSize: 0x10 }
+  - { offset: 0xD27B1, size: 0x8, addend: 0x0, symName: '_$ss20_SwiftNewtypeWrapperPss21_ObjectiveCBridgeable8RawValueRpzrlE016_forceBridgeFromD1C_6resultyAD_01_D5CTypeQZ_xSgztFZSo18NSFileAttributeKeya_Tt1gq5', symObjAddr: 0x120, symBinAddr: 0x13AB0, symSize: 0x80 }
+  - { offset: 0xD2843, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyas21_ObjectiveCBridgeableSCsACP024_conditionallyBridgeFromD1C_6resultSb01_D5CTypeQz_xSgztFZTW', symObjAddr: 0x1A0, symBinAddr: 0x13B30, symSize: 0x10 }
+  - { offset: 0xD2865, size: 0x8, addend: 0x0, symName: '_$ss20_SwiftNewtypeWrapperPss21_ObjectiveCBridgeable8RawValueRpzrlE024_conditionallyBridgeFromD1C_6resultSbAD_01_D5CTypeQZ_xSgztFZSo18NSFileAttributeKeya_Tt1gq5', symObjAddr: 0x1B0, symBinAddr: 0x13B40, symSize: 0x80 }
+  - { offset: 0xD2906, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyas21_ObjectiveCBridgeableSCsACP026_unconditionallyBridgeFromD1Cyx01_D5CTypeQzSgFZTW', symObjAddr: 0x230, symBinAddr: 0x13BC0, symSize: 0x40 }
+  - { offset: 0xD2994, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaSQSCSQ2eeoiySbx_xtFZTW', symObjAddr: 0x310, symBinAddr: 0x13C00, symSize: 0x70 }
+  - { offset: 0xD2A56, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyas35_HasCustomAnyHashableRepresentationSCsACP03_toefG0s0fG0VSgyFTW', symObjAddr: 0x420, symBinAddr: 0x13D00, symSize: 0x60 }
+  - { offset: 0xD2B3E, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaMa', symObjAddr: 0x3F0, symBinAddr: 0x13CD0, symSize: 0x30 }
+  - { offset: 0xD2B52, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyas20_SwiftNewtypeWrapperSCSYWb', symObjAddr: 0x480, symBinAddr: 0x13D60, symSize: 0x20 }
+  - { offset: 0xD2B66, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentationPWb', symObjAddr: 0x4A0, symBinAddr: 0x13D80, symSize: 0x20 }
+  - { offset: 0xD2B7A, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaSHSCSQWb', symObjAddr: 0x4C0, symBinAddr: 0x13DA0, symSize: 0x20 }
+  - { offset: 0xD2BA9, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaSYSCSY8rawValuexSg03RawE0Qz_tcfCTW', symObjAddr: 0x390, symBinAddr: 0x13C70, symSize: 0x40 }
+  - { offset: 0xD2BD3, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaSYSCSY8rawValue03RawE0QzvgTW', symObjAddr: 0x3D0, symBinAddr: 0x13CB0, symSize: 0x20 }
+  - { offset: 0xD2D7B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoCMa', symObjAddr: 0x50, symBinAddr: 0x13E50, symSize: 0x20 }
+  - { offset: 0xD2D8F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9optOutSetSo8NSNumberCyFZ', symObjAddr: 0xD0, symBinAddr: 0x13ED0, symSize: 0x10 }
+  - { offset: 0xD2DB2, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9optOutSetSo8NSNumberCyFZTo', symObjAddr: 0xE0, symBinAddr: 0x13EE0, symSize: 0x20 }
+  - { offset: 0xD2DE4, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC4IDFASSyFZ', symObjAddr: 0x100, symBinAddr: 0x13F00, symSize: 0xC0 }
+  - { offset: 0xD2E1D, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC4IDFASSyFZTo', symObjAddr: 0x1C0, symBinAddr: 0x13FC0, symSize: 0xE0 }
+  - { offset: 0xD2E47, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC4IDFVSSyFZ', symObjAddr: 0x2A0, symBinAddr: 0x140A0, symSize: 0x10 }
+  - { offset: 0xD2E63, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9modelNameSSyFZ', symObjAddr: 0x470, symBinAddr: 0x14270, symSize: 0x10 }
+  - { offset: 0xD2E7F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC10deviceNameSSyFZ', symObjAddr: 0x480, symBinAddr: 0x14280, symSize: 0x10 }
+  - { offset: 0xD2F02, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC8languageSSyFZ', symObjAddr: 0x4D0, symBinAddr: 0x142D0, symSize: 0x60 }
+  - { offset: 0xD3046, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC8languageSSyFZTo', symObjAddr: 0x590, symBinAddr: 0x14390, symSize: 0x70 }
+  - { offset: 0xD310B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC8timeZoneSSyFZ', symObjAddr: 0x600, symBinAddr: 0x14400, symSize: 0x70 }
+  - { offset: 0xD3144, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC8timeZoneSSyFZTo', symObjAddr: 0x670, symBinAddr: 0x14470, symSize: 0x80 }
+  - { offset: 0xD3176, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC10appVersionSSyFZ', symObjAddr: 0x6F0, symBinAddr: 0x144F0, symSize: 0x10 }
+  - { offset: 0xD3192, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC14appBuildNumberSSyFZ', symObjAddr: 0x720, symBinAddr: 0x14520, symSize: 0x10 }
+  - { offset: 0xD31AE, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC19appBundleIdentifierSSyFZ', symObjAddr: 0x750, symBinAddr: 0x14550, symSize: 0xA0 }
+  - { offset: 0xD31E7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC19appBundleIdentifierSSyFZTo', symObjAddr: 0x7F0, symBinAddr: 0x145F0, symSize: 0xB0 }
+  - { offset: 0xD3211, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9diskSpaceSDys11AnyHashableVypGSgyFZ', symObjAddr: 0x8A0, symBinAddr: 0x146A0, symSize: 0x10 }
+  - { offset: 0xD3234, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9diskSpaceSDys11AnyHashableVypGSgyFZTo', symObjAddr: 0x8B0, symBinAddr: 0x146B0, symSize: 0x60 }
+  - { offset: 0xD3266, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC20coreTelephonyNetworkSSyFZ', symObjAddr: 0x910, symBinAddr: 0x14710, symSize: 0x10 }
+  - { offset: 0xD327A, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC11networkTypeSSyFZ', symObjAddr: 0x940, symBinAddr: 0x14740, symSize: 0x10 }
+  - { offset: 0xD32DB, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC07simCardD0SDyS2SGyFZ', symObjAddr: 0x9A0, symBinAddr: 0x147A0, symSize: 0x10 }
+  - { offset: 0xD32FE, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC07simCardD0SDyS2SGyFZTo', symObjAddr: 0x9B0, symBinAddr: 0x147B0, symSize: 0x40 }
+  - { offset: 0xD3331, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC17richPushSupportedSbyFZ', symObjAddr: 0x9F0, symBinAddr: 0x147F0, symSize: 0x10 }
+  - { offset: 0xD3354, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC17richPushSupportedSbyFZTo', symObjAddr: 0xA00, symBinAddr: 0x14800, symSize: 0x10 }
+  - { offset: 0xD3387, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC20systemVersionEqualToySbSSFZ', symObjAddr: 0xA10, symBinAddr: 0x14810, symSize: 0x10 }
+  - { offset: 0xD33A3, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC24systemVersionGreaterThanySbSSFZ', symObjAddr: 0xA40, symBinAddr: 0x14840, symSize: 0x10 }
+  - { offset: 0xD33BF, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC33systemVersionGreaterThanOrEqualToySbSSFZ', symObjAddr: 0xA70, symBinAddr: 0x14870, symSize: 0x10 }
+  - { offset: 0xD33DB, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC21systemVersionLessThanySbSSFZ', symObjAddr: 0xAA0, symBinAddr: 0x148A0, symSize: 0x10 }
+  - { offset: 0xD33F7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC30systemVersionLessThanOrEqualToySbSSFZ', symObjAddr: 0xAD0, symBinAddr: 0x148D0, symSize: 0x10 }
+  - { offset: 0xD341E, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSS_Tg5', symObjAddr: 0xB40, symBinAddr: 0x14940, symSize: 0x60 }
+  - { offset: 0xD3456, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0xBA0, symBinAddr: 0x149A0, symSize: 0x30 }
+  - { offset: 0xD3483, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSo18NSFileAttributeKeya_Tg5', symObjAddr: 0xBD0, symBinAddr: 0x149D0, symSize: 0x80 }
+  - { offset: 0xD3522, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSS_Tg5', symObjAddr: 0xC50, symBinAddr: 0x14A50, symSize: 0xF0 }
+  - { offset: 0xD35A5, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0xD40, symBinAddr: 0x14B40, symSize: 0xC0 }
+  - { offset: 0xD35D2, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSo18NSFileAttributeKeya_Tg5', symObjAddr: 0xE00, symBinAddr: 0x14C00, symSize: 0x190 }
+  - { offset: 0xD36A7, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV12mutatingFind_8isUniques10_HashTableV6BucketV6bucket_Sb5foundtx_SbtFSS_SSTg5', symObjAddr: 0xF90, symBinAddr: 0x14D90, symSize: 0xC0 }
+  - { offset: 0xD370C, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV4copyyyFSS_SSTg5', symObjAddr: 0x1050, symBinAddr: 0x14E50, symSize: 0x210 }
+  - { offset: 0xD37E6, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV20_copyOrMoveAndResize8capacity12moveElementsySi_SbtFSS_SSTg5', symObjAddr: 0x1260, symBinAddr: 0x15060, symSize: 0x3A0 }
+  - { offset: 0xD38D9, size: 0x8, addend: 0x0, symName: '_$sSDyx3key_q_5valuetSD5IndexVyxq__GcigSS_SSTg5', symObjAddr: 0x1600, symBinAddr: 0x15400, symSize: 0x90 }
+  - { offset: 0xD3926, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV10startIndexSD0D0Vyxq__GvgSS_SSTg5', symObjAddr: 0x1690, symBinAddr: 0x15490, symSize: 0xA0 }
+  - { offset: 0xD3954, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9optOutSetSo8NSNumberCyFZTf4d_n', symObjAddr: 0x1730, symBinAddr: 0x15530, symSize: 0xB0 }
+  - { offset: 0xD3A22, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC4IDFVSSyFZTf4d_n', symObjAddr: 0x17E0, symBinAddr: 0x155E0, symSize: 0x150 }
+  - { offset: 0xD3AA2, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC10deviceNameSSyFZTf4d_n', symObjAddr: 0x1930, symBinAddr: 0x15730, symSize: 0x2A0 }
+  - { offset: 0xD3C7C, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9modelNameSSyFZTf4d_n', symObjAddr: 0x1CC0, symBinAddr: 0x15AC0, symSize: 0xE0 }
+  - { offset: 0xD3E59, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC10appVersionSSyFZTf4d_n', symObjAddr: 0x1F70, symBinAddr: 0x15D70, symSize: 0x130 }
+  - { offset: 0xD3E8D, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC14appBuildNumberSSyFZTf4d_n', symObjAddr: 0x20A0, symBinAddr: 0x15EA0, symSize: 0x110 }
+  - { offset: 0xD3F39, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC9diskSpaceSDys11AnyHashableVypGSgyFZTf4d_n', symObjAddr: 0x21B0, symBinAddr: 0x15FB0, symSize: 0x530 }
+  - { offset: 0xD424C, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC20coreTelephonyNetworkSSyFZTf4d_n', symObjAddr: 0x26E0, symBinAddr: 0x164E0, symSize: 0x260 }
+  - { offset: 0xD431E, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC11networkTypeSSyFZTf4d_n', symObjAddr: 0x2940, symBinAddr: 0x16740, symSize: 0x120 }
+  - { offset: 0xD4605, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC07simCardD0SDyS2SGyFZTf4d_n', symObjAddr: 0x2A60, symBinAddr: 0x16860, symSize: 0x720 }
+  - { offset: 0xD4B0B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC17richPushSupportedSbyFZTf4d_n', symObjAddr: 0x3180, symBinAddr: 0x16F80, symSize: 0x490 }
+  - { offset: 0xD4C50, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC20systemVersionEqualToySbSSFZTf4nd_n', symObjAddr: 0x3610, symBinAddr: 0x17410, symSize: 0x140 }
+  - { offset: 0xD4CAC, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC24systemVersionGreaterThanySbSSFZTf4nd_n', symObjAddr: 0x3750, symBinAddr: 0x17550, symSize: 0x140 }
+  - { offset: 0xD4D08, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC33systemVersionGreaterThanOrEqualToySbSSFZTf4nd_n', symObjAddr: 0x3890, symBinAddr: 0x17690, symSize: 0x140 }
+  - { offset: 0xD4D79, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC21systemVersionLessThanySbSSFZTf4nd_n', symObjAddr: 0x39D0, symBinAddr: 0x177D0, symSize: 0x140 }
+  - { offset: 0xD4DD5, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoC30systemVersionLessThanOrEqualToySbSSFZTf4nd_n', symObjAddr: 0x3B10, symBinAddr: 0x17910, symSize: 0x140 }
+  - { offset: 0xD4E46, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledName, symObjAddr: 0x3C50, symBinAddr: 0x17A50, symSize: 0x40 }
+  - { offset: 0xD4E5A, size: 0x8, addend: 0x0, symName: '_$sS2SSysWl', symObjAddr: 0x3C90, symBinAddr: 0x17A90, symSize: 0x30 }
+  - { offset: 0xD4E6E, size: 0x8, addend: 0x0, symName: '_$sSo18NSFileAttributeKeyaABSHSCWl', symObjAddr: 0x3CF0, symBinAddr: 0x17AF0, symSize: 0x40 }
+  - { offset: 0xD4E82, size: 0x8, addend: 0x0, symName: '_$sypWOc', symObjAddr: 0x3D30, symBinAddr: 0x17B30, symSize: 0x30 }
+  - { offset: 0xD4E96, size: 0x8, addend: 0x0, symName: '_$sypWOb', symObjAddr: 0x3D60, symBinAddr: 0x17B60, symSize: 0x20 }
+  - { offset: 0xD4EAA, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOc', symObjAddr: 0x3D80, symBinAddr: 0x17B80, symSize: 0x30 }
+  - { offset: 0xD4EBE, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOh', symObjAddr: 0x3DB0, symBinAddr: 0x17BB0, symSize: 0x30 }
+  - { offset: 0xD4ED2, size: 0x8, addend: 0x0, symName: '_$s10Foundation4UUIDVSgWOb', symObjAddr: 0x3E30, symBinAddr: 0x17C30, symSize: 0x40 }
+  - { offset: 0xD4EF3, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoCACycfC', symObjAddr: 0x0, symBinAddr: 0x13E00, symSize: 0x20 }
+  - { offset: 0xD4F07, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoCACycfc', symObjAddr: 0x20, symBinAddr: 0x13E20, symSize: 0x30 }
+  - { offset: 0xD4F3F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoCACycfcTo', symObjAddr: 0x70, symBinAddr: 0x13E70, symSize: 0x30 }
+  - { offset: 0xD4F7A, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10DeviceInfoCfD', symObjAddr: 0xA0, symBinAddr: 0x13EA0, symSize: 0x30 }
+  - { offset: 0xD50CF, size: 0x8, addend: 0x0, symName: '_$sSlsE5first7ElementQzSgvgSDyS2SG_Tg5', symObjAddr: 0x530, symBinAddr: 0x14330, symSize: 0x60 }
+  - { offset: 0xD52CA, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_SSTt0g5Tf4g_n', symObjAddr: 0x1BD0, symBinAddr: 0x159D0, symSize: 0xF0 }
+  - { offset: 0xD544C, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCs11AnyHashableV_ypTt0g5Tf4g_n', symObjAddr: 0x1DA0, symBinAddr: 0x15BA0, symSize: 0xF0 }
+  - { offset: 0xD5561, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_So8NSNumberCTt0g5Tf4g_n', symObjAddr: 0x1E90, symBinAddr: 0x15C90, symSize: 0xE0 }
+  - { offset: 0xD5D23, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoCMa', symObjAddr: 0x3B0, symBinAddr: 0x18020, symSize: 0x20 }
+  - { offset: 0xD5D37, size: 0x8, addend: 0x0, symName: '_$sypSgWOh', symObjAddr: 0x3D0, symBinAddr: 0x18040, symSize: 0x30 }
+  - { offset: 0xD5D6F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoC11buildStringSSvgZ', symObjAddr: 0x20, symBinAddr: 0x17CC0, symSize: 0x10 }
+  - { offset: 0xD5D83, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoC13versionStringSSvgZ', symObjAddr: 0x80, symBinAddr: 0x17CF0, symSize: 0x10 }
+  - { offset: 0xD5D97, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoCACycfC', symObjAddr: 0x90, symBinAddr: 0x17D00, symSize: 0x20 }
+  - { offset: 0xD5DAB, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoCACycfc', symObjAddr: 0xB0, symBinAddr: 0x17D20, symSize: 0x30 }
+  - { offset: 0xD5DE3, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoCACycfcTo', symObjAddr: 0xE0, symBinAddr: 0x17D50, symSize: 0x30 }
+  - { offset: 0xD5E1E, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoCfD', symObjAddr: 0x110, symBinAddr: 0x17D80, symSize: 0x30 }
+  - { offset: 0xD5E94, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoC11buildStringSSvgZTf4d_n', symObjAddr: 0x140, symBinAddr: 0x17DB0, symSize: 0x130 }
+  - { offset: 0xD5ED4, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension13FrameworkInfoC13versionStringSSvgZTf4d_n', symObjAddr: 0x270, symBinAddr: 0x17EE0, symSize: 0x140 }
+  - { offset: 0xD600C, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC17aiquaNotification_WZ', symObjAddr: 0x0, symBinAddr: 0x18070, symSize: 0x80 }
+  - { offset: 0xD6030, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC17aiquaNotificationACvpZ', symObjAddr: 0x100, symBinAddr: 0x2EFD0, symSize: 0x0 }
+  - { offset: 0xD6082, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC17aiquaNotification_WZ', symObjAddr: 0x0, symBinAddr: 0x18070, symSize: 0x80 }
+  - { offset: 0xD6101, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC17aiquaNotificationACvgZ', symObjAddr: 0x80, symBinAddr: 0x180F0, symSize: 0x40 }
+  - { offset: 0xD6146, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC17aiquaNotificationACvgZTo', symObjAddr: 0xC0, symBinAddr: 0x18130, symSize: 0x3A }
+  - { offset: 0xD6166, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC17aiquaNotificationACvgZTo', symObjAddr: 0xC0, symBinAddr: 0x18130, symSize: 0x3A }
+  - { offset: 0xD6314, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC13dateFormatter33_1B753D4966931201BDAF117058507976LLSo06NSDateE0CvpZ', symObjAddr: 0xF80, symBinAddr: 0x2EFD8, symSize: 0x0 }
+  - { offset: 0xD653B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerCMa', symObjAddr: 0x130, symBinAddr: 0x182A0, symSize: 0x20 }
+  - { offset: 0xD663B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeO11descriptionSSvg', symObjAddr: 0x570, symBinAddr: 0x186E0, symSize: 0xA0 }
+  - { offset: 0xD6672, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC13dateFormatter33_1B753D4966931201BDAF117058507976LL_WZ', symObjAddr: 0x770, symBinAddr: 0x18840, symSize: 0x80 }
+  - { offset: 0xD6710, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerCfETo', symObjAddr: 0x8A0, symBinAddr: 0x18970, symSize: 0x20 }
+  - { offset: 0xD6773, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOs23CustomStringConvertibleAAsADP11descriptionSSvgTW', symObjAddr: 0x9D0, symBinAddr: 0x18AA0, symSize: 0xA0 }
+  - { offset: 0xD67FD, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSHAASQWb', symObjAddr: 0xD80, symBinAddr: 0x18E50, symSize: 0x10 }
+  - { offset: 0xD6811, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOACSQAAWl', symObjAddr: 0xD90, symBinAddr: 0x18E60, symSize: 0x30 }
+  - { offset: 0xD6825, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOMa', symObjAddr: 0xE90, symBinAddr: 0x18F60, symSize: 0x10 }
+  - { offset: 0xD6839, size: 0x8, addend: 0x0, symName: '_$sSo9OS_os_logCMa', symObjAddr: 0xEA0, symBinAddr: 0x18F70, symSize: 0x40 }
+  - { offset: 0xD684D, size: 0x8, addend: 0x0, symName: ___swift_project_boxed_opaque_existential_1, symObjAddr: 0xEE0, symBinAddr: 0x18FB0, symSize: 0x30 }
+  - { offset: 0xD6861, size: 0x8, addend: 0x0, symName: '_$sS2Ss7CVarArg10FoundationWl', symObjAddr: 0xF50, symBinAddr: 0x18FE0, symSize: 0x2D }
+  - { offset: 0xD6957, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSQAASQ2eeoiySbx_xtFZTW', symObjAddr: 0x8E0, symBinAddr: 0x189B0, symSize: 0x10 }
+  - { offset: 0xD69E8, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSHAASH9hashValueSivgTW', symObjAddr: 0x8F0, symBinAddr: 0x189C0, symSize: 0x40 }
+  - { offset: 0xD6A82, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSHAASH4hash4intoys6HasherVz_tFTW', symObjAddr: 0x930, symBinAddr: 0x18A00, symSize: 0x20 }
+  - { offset: 0xD6AC0, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSHAASH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0x950, symBinAddr: 0x18A20, symSize: 0x40 }
+  - { offset: 0xD6BD0, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC8categoryACSS_tcfC', symObjAddr: 0x0, symBinAddr: 0x18170, symSize: 0x50 }
+  - { offset: 0xD6C21, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC8categorySSvgTo', symObjAddr: 0x50, symBinAddr: 0x181C0, symSize: 0x50 }
+  - { offset: 0xD6C54, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC8categorySSvg', symObjAddr: 0xA0, symBinAddr: 0x18210, symSize: 0x30 }
+  - { offset: 0xD6C85, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC7enabledSbvgTo', symObjAddr: 0xD0, symBinAddr: 0x18240, symSize: 0x10 }
+  - { offset: 0xD6C99, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC7enabledSbvg', symObjAddr: 0xE0, symBinAddr: 0x18250, symSize: 0x10 }
+  - { offset: 0xD6CBA, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC8categoryACSS_tcfc', symObjAddr: 0xF0, symBinAddr: 0x18260, symSize: 0x40 }
+  - { offset: 0xD6D96, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC3log33_1B753D4966931201BDAF117058507976LL5level_yAA7LogTypeO_AA0I7MessageVtF', symObjAddr: 0x1C0, symBinAddr: 0x18330, symSize: 0x2F0 }
+  - { offset: 0xD6FA5, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC9shouldLogySbAA0E4TypeOFZ', symObjAddr: 0x4B0, symBinAddr: 0x18620, symSize: 0x60 }
+  - { offset: 0xD7007, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC9shouldLogySbAA0E4TypeOFZTo', symObjAddr: 0x510, symBinAddr: 0x18680, symSize: 0x60 }
+  - { offset: 0xD7061, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC11description3forSSAA7LogTypeO_tFZTo', symObjAddr: 0x6B0, symBinAddr: 0x18780, symSize: 0xC0 }
+  - { offset: 0xD70BE, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerCACycfC', symObjAddr: 0x7F0, symBinAddr: 0x188C0, symSize: 0x20 }
+  - { offset: 0xD70D2, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerCACycfc', symObjAddr: 0x810, symBinAddr: 0x188E0, symSize: 0x30 }
+  - { offset: 0xD712B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerCACycfcTo', symObjAddr: 0x840, symBinAddr: 0x18910, symSize: 0x30 }
+  - { offset: 0xD718A, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerCfD', symObjAddr: 0x870, symBinAddr: 0x18940, symSize: 0x30 }
+  - { offset: 0xD71B3, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeO8rawValueACSgSi_tcfC', symObjAddr: 0x8C0, symBinAddr: 0x18990, symSize: 0x10 }
+  - { offset: 0xD71C7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeO8rawValueSivg', symObjAddr: 0x8D0, symBinAddr: 0x189A0, symSize: 0x10 }
+  - { offset: 0xD71F7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSYAASY8rawValuexSg03RawF0Qz_tcfCTW', symObjAddr: 0x990, symBinAddr: 0x18A60, symSize: 0x30 }
+  - { offset: 0xD7220, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeOSYAASY8rawValue03RawF0QzvgTW', symObjAddr: 0x9C0, symBinAddr: 0x18A90, symSize: 0x10 }
+  - { offset: 0xD7234, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC12getOSLogType4from12distributionSo13os_log_type_taAA03LogF0O_AA15AppDistributionOtFZTf4nnd_n', symObjAddr: 0xA70, symBinAddr: 0x18B40, symSize: 0x90 }
+  - { offset: 0xD728B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension6LoggerC16formattedMessage33_1B753D4966931201BDAF117058507976LL5level8category7messageSSAA7LogTypeO_SSAA0lE0VtFZTf4nnnd_n', symObjAddr: 0xB00, symBinAddr: 0x18BD0, symSize: 0x260 }
+  - { offset: 0xD744A, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension7LogTypeO8rawValueACSgSi_tcfCTf4nd_n', symObjAddr: 0xD60, symBinAddr: 0x18E30, symSize: 0x20 }
+  - { offset: 0xD7622, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV11descriptionSSvg', symObjAddr: 0x120, symBinAddr: 0x190C0, symSize: 0x30 }
+  - { offset: 0xD7647, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV13stringLiteralACSS_tcfC', symObjAddr: 0x180, symBinAddr: 0x190F0, symSize: 0x10 }
+  - { offset: 0xD769A, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs26ExpressibleByStringLiteralAAsADP06stringH0x0gH4TypeQz_tcfCTW', symObjAddr: 0x190, symBinAddr: 0x19100, symSize: 0x10 }
+  - { offset: 0xD776B, size: 0x8, addend: 0x0, symName: '_$sypSgWOc', symObjAddr: 0x2F0, symBinAddr: 0x19250, symSize: 0x40 }
+  - { offset: 0xD777F, size: 0x8, addend: 0x0, symName: ___swift_destroy_boxed_opaque_existential_0, symObjAddr: 0x370, symBinAddr: 0x19290, symSize: 0x30 }
+  - { offset: 0xD7793, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOSHAASQWb', symObjAddr: 0x3C0, symBinAddr: 0x192C0, symSize: 0x10 }
+  - { offset: 0xD77A7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOACSQAAWl', symObjAddr: 0x3D0, symBinAddr: 0x192D0, symSize: 0x30 }
+  - { offset: 0xD77BB, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs26ExpressibleByStringLiteralAAs0ef23ExtendedGraphemeClusterH0PWb', symObjAddr: 0x400, symBinAddr: 0x19300, symSize: 0x10 }
+  - { offset: 0xD77CF, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVACs43ExpressibleByExtendedGraphemeClusterLiteralAAWl', symObjAddr: 0x410, symBinAddr: 0x19310, symSize: 0x30 }
+  - { offset: 0xD77E3, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs26ExpressibleByStringLiteralAA0gH4TypesADP_s01_ef7BuiltingH0PWT', symObjAddr: 0x440, symBinAddr: 0x19340, symSize: 0x10 }
+  - { offset: 0xD77F7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs43ExpressibleByExtendedGraphemeClusterLiteralAAs0ef13UnicodeScalarJ0PWb', symObjAddr: 0x450, symBinAddr: 0x19350, symSize: 0x10 }
+  - { offset: 0xD780B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVACs33ExpressibleByUnicodeScalarLiteralAAWl', symObjAddr: 0x460, symBinAddr: 0x19360, symSize: 0x30 }
+  - { offset: 0xD781F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs43ExpressibleByExtendedGraphemeClusterLiteralAA0ghiJ4TypesADP_s01_ef7BuiltinghiJ0PWT', symObjAddr: 0x490, symBinAddr: 0x19390, symSize: 0x10 }
+  - { offset: 0xD7833, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs33ExpressibleByUnicodeScalarLiteralAA0ghI4TypesADP_s01_ef7BuiltinghI0PWT', symObjAddr: 0x4A0, symBinAddr: 0x193A0, symSize: 0x10 }
+  - { offset: 0xD7847, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs32ExpressibleByStringInterpolationAAs0efG7LiteralPWb', symObjAddr: 0x520, symBinAddr: 0x193D0, symSize: 0x10 }
+  - { offset: 0xD785B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVACs26ExpressibleByStringLiteralAAWl', symObjAddr: 0x530, symBinAddr: 0x193E0, symSize: 0x30 }
+  - { offset: 0xD786F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVs32ExpressibleByStringInterpolationAA0gH0sADP_s0gH8ProtocolPWT', symObjAddr: 0x560, symBinAddr: 0x19410, symSize: 0x10 }
+  - { offset: 0xD7883, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationVAEs0eF8ProtocolAAWl', symObjAddr: 0x570, symBinAddr: 0x19420, symSize: 0x30 }
+  - { offset: 0xD7897, size: 0x8, addend: 0x0, symName: ___swift_memcpy16_8, symObjAddr: 0x5A0, symBinAddr: 0x19450, symSize: 0x10 }
+  - { offset: 0xD78AB, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageVMa', symObjAddr: 0x5B0, symBinAddr: 0x19460, symSize: 0x10 }
+  - { offset: 0xD78BF, size: 0x8, addend: 0x0, symName: ___swift_memcpy1_1, symObjAddr: 0x5C0, symBinAddr: 0x19470, symSize: 0x10 }
+  - { offset: 0xD78D3, size: 0x8, addend: 0x0, symName: ___swift_noop_void_return, symObjAddr: 0x5D0, symBinAddr: 0x19480, symSize: 0x10 }
+  - { offset: 0xD78E7, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOwet', symObjAddr: 0x5E0, symBinAddr: 0x19490, symSize: 0x80 }
+  - { offset: 0xD78FB, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOwst', symObjAddr: 0x660, symBinAddr: 0x19510, symSize: 0xD0 }
+  - { offset: 0xD790F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOwug', symObjAddr: 0x730, symBinAddr: 0x195E0, symSize: 0x10 }
+  - { offset: 0xD7923, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOwup', symObjAddr: 0x740, symBinAddr: 0x195F0, symSize: 0x10 }
+  - { offset: 0xD7937, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOwui', symObjAddr: 0x750, symBinAddr: 0x19600, symSize: 0x10 }
+  - { offset: 0xD794B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOMa', symObjAddr: 0x760, symBinAddr: 0x19610, symSize: 0x10 }
+  - { offset: 0xD795F, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationVwCP', symObjAddr: 0x770, symBinAddr: 0x19620, symSize: 0x30 }
+  - { offset: 0xD7973, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationVwxx', symObjAddr: 0x7A0, symBinAddr: 0x19650, symSize: 0x10 }
+  - { offset: 0xD7987, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationVwta', symObjAddr: 0x800, symBinAddr: 0x196B0, symSize: 0x30 }
+  - { offset: 0xD799B, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationVMa', symObjAddr: 0x8D0, symBinAddr: 0x19780, symSize: 0x10 }
+  - { offset: 0xD7A10, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyOSHAASH13_rawHashValue4seedS2i_tFTW', symObjAddr: 0xE0, symBinAddr: 0x19080, symSize: 0x40 }
+  - { offset: 0xD7AE6, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyO2eeoiySbAC_ACtFZ', symObjAddr: 0x0, symBinAddr: 0x19010, symSize: 0x10 }
+  - { offset: 0xD7B22, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyO4hash4intoys6HasherVz_tF', symObjAddr: 0x10, symBinAddr: 0x19020, symSize: 0x20 }
+  - { offset: 0xD7B98, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogPrivacyO9hashValueSivg', symObjAddr: 0x30, symBinAddr: 0x19040, symSize: 0x40 }
+  - { offset: 0xD7CA5, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationV15literalCapacity18interpolationCountAESi_SitcfC', symObjAddr: 0x1B0, symBinAddr: 0x19110, symSize: 0x40 }
+  - { offset: 0xD7CDF, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationV13appendLiteralyySSF', symObjAddr: 0x1F0, symBinAddr: 0x19150, symSize: 0x10 }
+  - { offset: 0xD7D14, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationV06appendF0_7privacyyypSg_AA0C7PrivacyOtF', symObjAddr: 0x200, symBinAddr: 0x19160, symSize: 0xF0 }
+  - { offset: 0xD7DB4, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension10LogMessageV19StringInterpolationVs0eF8ProtocolAAsAFP13appendLiteralyy0eI4TypeQzFTW', symObjAddr: 0x500, symBinAddr: 0x193B0, symSize: 0x20 }
+  - { offset: 0xD7F10, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyC6sharedACvpZ', symObjAddr: 0x70E0, symBinAddr: 0x302C8, symSize: 0x0 }
+  - { offset: 0xD8167, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyC6shared_WZ', symObjAddr: 0x250, symBinAddr: 0x198D0, symSize: 0x120 }
+  - { offset: 0xD820C, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension8LogLevelOSHAASQWb', symObjAddr: 0x750, symBinAddr: 0x19DD0, symSize: 0x10 }
+  - { offset: 0xD8220, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension8LogLevelOACSQAAWl', symObjAddr: 0x760, symBinAddr: 0x19DE0, symSize: 0x30 }
+  - { offset: 0xD8234, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension8LogLevelOMa', symObjAddr: 0x790, symBinAddr: 0x19E10, symSize: 0x10 }
+  - { offset: 0xD8248, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension26BundleDistributionProviderCMa', symObjAddr: 0x7B0, symBinAddr: 0x19E20, symSize: 0x20 }
+  - { offset: 0xD825C, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyCMa', symObjAddr: 0x7D0, symBinAddr: 0x19E40, symSize: 0x20 }
+  - { offset: 0xD8270, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension15AppDistributionOMa', symObjAddr: 0x990, symBinAddr: 0x19E60, symSize: 0x10 }
+  - { offset: 0xD8284, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension15AppDistributionOSHAASQWb', symObjAddr: 0x9A0, symBinAddr: 0x19E70, symSize: 0x10 }
+  - { offset: 0xD8298, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension15AppDistributionOACSQAAWl', symObjAddr: 0x9B0, symBinAddr: 0x19E80, symSize: 0x30 }
+  - { offset: 0xD82AC, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyC14effectiveLevelAA0cF0OvgAFyXEfU_TA', symObjAddr: 0xA10, symBinAddr: 0x19EB0, symSize: 0x50 }
+  - { offset: 0xD8315, size: 0x8, addend: 0x0, symName: ___swift_mutable_project_boxed_opaque_existential_1, symObjAddr: 0xA90, symBinAddr: 0x19F00, symSize: 0x30 }
+  - { offset: 0xD8329, size: 0x8, addend: 0x0, symName: '_$sSo17OS_dispatch_queueCMa', symObjAddr: 0xAC0, symBinAddr: 0x19F30, symSize: 0x40 }
+  - { offset: 0xD833D, size: 0x8, addend: 0x0, symName: '_$sSaySo17OS_dispatch_queueC8DispatchE10AttributesVGMa', symObjAddr: 0xB70, symBinAddr: 0x19FA0, symSize: 0x50 }
+  - { offset: 0xD8351, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension21DistributionProviding_pWOb', symObjAddr: 0xBC0, symBinAddr: 0x19FF0, symSize: 0x1F }
+  - { offset: 0xD83BC, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyC06shouldC0ySbAA0C4TypeOF', symObjAddr: 0x0, symBinAddr: 0x19800, symSize: 0x70 }
+  - { offset: 0xD842D, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension8LogLevelO8rawValueACSgSi_tcfC', symObjAddr: 0x70, symBinAddr: 0x19870, symSize: 0x10 }
+  - { offset: 0xD8454, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension8LogLevelOSYAASY8rawValuexSg03RawF0Qz_tcfCTW', symObjAddr: 0x140, symBinAddr: 0x19880, symSize: 0x30 }
+  - { offset: 0xD847D, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension26BundleDistributionProviderCfD', symObjAddr: 0x230, symBinAddr: 0x198B0, symSize: 0x20 }
+  - { offset: 0xD8578, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyCfD', symObjAddr: 0x370, symBinAddr: 0x199F0, symSize: 0x30 }
+  - { offset: 0xD8606, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension9LogPolicyC12distributionAcA21DistributionProviding_p_tcfcTf4en_nAA06BundleF8ProviderC_Tg5', symObjAddr: 0x3A0, symBinAddr: 0x19A20, symSize: 0x1B0 }
+  - { offset: 0xD86BD, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension26BundleDistributionProviderC04hostC033_EF83DD01AB52465A4E87C73BC96CCCE0LL3forSo8NSBundleCAH_tFZTf4nd_n', symObjAddr: 0x550, symBinAddr: 0x19BD0, symSize: 0x1E0 }
+  - { offset: 0xD873E, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension8LogLevelO8rawValueACSgSi_tcfCTf4nd_n', symObjAddr: 0x730, symBinAddr: 0x19DB0, symSize: 0x20 }
+  - { offset: 0xD8872, size: 0x8, addend: 0x0, symName: '_$sSS15AppierExtensionE10isValidStrSbyF', symObjAddr: 0x0, symBinAddr: 0x1A010, symSize: 0xC0 }
+  - { offset: 0xD8962, size: 0x8, addend: 0x0, symName: '_$sSS15AppierExtensionE10isValidStrSbyF', symObjAddr: 0x0, symBinAddr: 0x1A010, symSize: 0xC0 }
+  - { offset: 0xD8A88, size: 0x8, addend: 0x0, symName: '_$sSS15AppierExtensionE12SHA256stringSSvg', symObjAddr: 0xF0, symBinAddr: 0x1A0D0, symSize: 0x330 }
+  - { offset: 0xD8EB9, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE10isValidStrSbyF', symObjAddr: 0x420, symBinAddr: 0x1A400, symSize: 0xD0 }
+  - { offset: 0xD8F15, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE10isValidStrSbyFTo', symObjAddr: 0x4F0, symBinAddr: 0x1A4D0, symSize: 0x30 }
+  - { offset: 0xD8F31, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE10encodedURL10Foundation0E0VSgyF', symObjAddr: 0x520, symBinAddr: 0x1A500, symSize: 0x30 }
+  - { offset: 0xD8F50, size: 0x8, addend: 0x0, symName: '_$sSS15AppierExtensionE10encodedURL10Foundation0D0VSgyF', symObjAddr: 0x550, symBinAddr: 0x1A530, symSize: 0x3A0 }
+  - { offset: 0xD9020, size: 0x8, addend: 0x0, symName: '_$s10Foundation3URLVSgWOh', symObjAddr: 0x930, symBinAddr: 0x1A8D0, symSize: 0x30 }
+  - { offset: 0xD9052, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE10encodedURL10Foundation0E0VSgyFTo', symObjAddr: 0x960, symBinAddr: 0x1A900, symSize: 0xC0 }
+  - { offset: 0xD90A5, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE32isStringContainsNewLineCharacterSbyF', symObjAddr: 0xA20, symBinAddr: 0x1A9C0, symSize: 0xC0 }
+  - { offset: 0xD90DC, size: 0x8, addend: 0x0, symName: '_$sSS15AppierExtensionE32isStringContainsNewLineCharacterSbyF', symObjAddr: 0xAE0, symBinAddr: 0x1AA80, symSize: 0xA0 }
+  - { offset: 0xD9119, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE32isStringContainsNewLineCharacterSbyFTo', symObjAddr: 0xB80, symBinAddr: 0x1AB20, symSize: 0xF0 }
+  - { offset: 0xD9184, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE12SHA256stringABvgTo', symObjAddr: 0xC70, symBinAddr: 0x1AC10, symSize: 0xA0 }
+  - { offset: 0xD91D5, size: 0x8, addend: 0x0, symName: '_$sSo8NSStringC15AppierExtensionE12SHA256stringABvg', symObjAddr: 0xD10, symBinAddr: 0x1ACB0, symSize: 0x80 }
+  - { offset: 0xD9210, size: 0x8, addend: 0x0, symName: '_$s10Foundation4DataV15_RepresentationOWOy', symObjAddr: 0xD90, symBinAddr: 0x1AD30, symSize: 0x40 }
+  - { offset: 0xD9224, size: 0x8, addend: 0x0, symName: '_$s10Foundation4DataVSgWOe', symObjAddr: 0xDD0, symBinAddr: 0x1AD70, symSize: 0x20 }
+  - { offset: 0xD9238, size: 0x8, addend: 0x0, symName: '_$s10Foundation4DataV15_RepresentationOWOe', symObjAddr: 0xDF0, symBinAddr: 0x1AD90, symSize: 0x3F }
+  - { offset: 0xD946C, size: 0x8, addend: 0x0, symName: '_$s10Foundation4DataVSgSo13NSURLResponseCSgs5Error_pSgIeghggg_So6NSDataCSgAGSo7NSErrorCSgIeyBhyyy_TR', symObjAddr: 0x40, symBinAddr: 0x1AE10, symSize: 0xF0 }
+  - { offset: 0xD9484, size: 0x8, addend: 0x0, symName: '_$s10Foundation3URLVSgSo13NSURLResponseCSgs5Error_pSgIeghngg_So5NSURLCSgAGSo7NSErrorCSgIeyBhyyy_TR', symObjAddr: 0x290, symBinAddr: 0x1B060, symSize: 0x100 }
+  - { offset: 0xD949C, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x390, symBinAddr: 0x1B160, symSize: 0x20 }
+  - { offset: 0xD94B0, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x3B0, symBinAddr: 0x1B180, symSize: 0x10 }
+  - { offset: 0xD95C0, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension19UserDefaultsStorageCMi', symObjAddr: 0x10, symBinAddr: 0x1B1D0, symSize: 0x10 }
+  - { offset: 0xD95D8, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension19UserDefaultsStorageCMi', symObjAddr: 0x10, symBinAddr: 0x1B1D0, symSize: 0x10 }
+  - { offset: 0xD95EC, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension19UserDefaultsStorageCMr', symObjAddr: 0x20, symBinAddr: 0x1B1E0, symSize: 0x50 }
+  - { offset: 0xD9639, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension19UserDefaultsStorageCMa', symObjAddr: 0xC0, symBinAddr: 0x1B280, symSize: 0x10 }
+  - { offset: 0xD964D, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension32UserDefaultsStorageErrorDelegate_pSgXwWOh', symObjAddr: 0xD0, symBinAddr: 0x1B290, symSize: 0x20 }
+  - { offset: 0xD9661, size: 0x8, addend: 0x0, symName: ___swift_instantiateGenericMetadata, symObjAddr: 0xF0, symBinAddr: 0x1B2B0, symSize: 0x26 }
+  - { offset: 0xD9686, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension19UserDefaultsStorageCfd', symObjAddr: 0x70, symBinAddr: 0x1B230, symSize: 0x30 }
+  - { offset: 0xD96AF, size: 0x8, addend: 0x0, symName: '_$s15AppierExtension19UserDefaultsStorageCfD', symObjAddr: 0xA0, symBinAddr: 0x1B260, symSize: 0x20 }
+...

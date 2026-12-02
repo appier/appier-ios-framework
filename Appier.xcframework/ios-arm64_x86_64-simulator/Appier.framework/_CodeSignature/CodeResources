@@ -26,7 +26,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		NRLq4DP9M600YdQIv+nPqCem99Q=
+		bgPtykiTT2IhdXbWaKdbETpdQvY=
 		</data>
 		<key>Headers/AIDNotification.h</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Headers/AiquaSDKImpl.h</key>
 		<data>
-		ULgTuOgoL4vchX1ba4oI4o07HM4=
+		kKZeLi/dioqtLH3Alf7G3hrG4k0=
 		</data>
 		<key>Headers/Appier-Swift.h</key>
 		<data>
-		PlsO0GGkuaWFhT1l1Z2DkYsRHx0=
+		Yb7qXFVkOlaNUhxr2Cysz7+ssZk=
 		</data>
 		<key>Headers/Appier.h</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>Headers/AppierQGSdk.h</key>
 		<data>
-		GiZmdglI5TL6JFtahJKoeUMXZsA=
+		/y2GUABkw6IjfX4Sk/wKFg/wZHY=
 		</data>
 		<key>Headers/AsyncResult.h</key>
 		<data>
@@ -110,11 +110,11 @@
 		</data>
 		<key>Headers/QGNotificationSdk.h</key>
 		<data>
-		ToydtJ5gnkle+ZIMQD3Gq/WZS0o=
+		2R32YEOV1bZAMymGLOtexMSWtXQ=
 		</data>
 		<key>Headers/QGNotificationService.h</key>
 		<data>
-		8nquyx9CrIfImaUtU9wjwCq+zzk=
+		yoFZ5MoWHT5/hEUbaU6dQa+Umrs=
 		</data>
 		<key>Headers/QGSdk.h</key>
 		<data>
@@ -130,47 +130,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		CcQO50pvEieO8odkruZEcHmt8ao=
+		tXmLI0jVYBACSxpa0QfCq1DAfdg=
 		</data>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		KXNL1i3xFC4sIjrGLxjPQsL6Bss=
+		foDL8+hVEeN4ZNW35bbXsMWbKiA=
 		</data>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		gfZJNbStYDzPQ0Ixmc7XBmJXjOc=
+		XKnf8ERXcVWc2UHb49uCjxZwvIo=
 		</data>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		gjnyhR3yCkdl4kFrxCBKWTmtqlQ=
+		lzFNuk/qparDeZQGq2lBhDNjcME=
 		</data>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		eicXVZN+H0tKveS3h6BRie6MtWI=
+		3dmjw9BLwE4Q+QMnY6RCryISPx4=
 		</data>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uNnpYequ6X0WOgcdGIYFDUsA6QQ=
+		Pljz/2DmI+Dy+5wGIKecec3mEUE=
 		</data>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		KXNL1i3xFC4sIjrGLxjPQsL6Bss=
+		foDL8+hVEeN4ZNW35bbXsMWbKiA=
 		</data>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		wfSF7wKNasFEJKfg+Njm+ku0qq8=
+		H60XAwSkCCQeA+Bk7tqsHFsi9nU=
 		</data>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		J3Sdd0QE2R0qqvLfOvZxXu8vbQs=
+		r8b8m/Xh0mLmK/XXtHUQr1W4FMA=
 		</data>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		9GfgsouiAMSLo6PNBq30fdZAxy8=
+		BKWpdPKt6jubv2001RVYYK90zR0=
 		</data>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		O1VkTxDKR/XYEznbJ3JFAoLlXDQ=
+		X/h+l2JfEW8Ot4K6ls2ZbcLpLj0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -248,10 +248,6 @@
 	<dict>
 		<key>AIQCoreData.momd/AIQCoreData.mom</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			7k+q2GvK2boU6WOAg3RiyXaAj1s=
-			</data>
 			<key>hash2</key>
 			<data>
 			c9TPeqpsdr9s7BSPZQ/Sp2ywR8dPv/Rf19CHx9L0wdY=
@@ -259,10 +255,6 @@
 		</dict>
 		<key>AIQCoreData.momd/AIQCoreData.omo</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			hzt3o23eXIbbI3sD8Q8CsMBrJP4=
-			</data>
 			<key>hash2</key>
 			<data>
 			nqZh9QRtPVhiufJ60GBFPURzWm3AUOrVBvsh3Dg2+1w=
@@ -270,10 +262,6 @@
 		</dict>
 		<key>AIQCoreData.momd/VersionInfo.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wphbH5QZWiFuLK1bWWiG5vxjc8s=
-			</data>
 			<key>hash2</key>
 			<data>
 			1IKkclkqf6iuz497xAyS2sWEKaeBXDQAIT5yCRgVWkY=
@@ -281,10 +269,6 @@
 		</dict>
 		<key>AIQCoreDataV2.momd/AIQCoreDataV2.mom</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			jTDcDi0qh6pX05m+yc9u7TULNCw=
-			</data>
 			<key>hash2</key>
 			<data>
 			u0qJzjTOFFAzD5pjKzF03V+lxIRzPQWh9Yjb7arGms0=
@@ -292,10 +276,6 @@
 		</dict>
 		<key>AIQCoreDataV2.momd/VersionInfo.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Q/a+S8yuZFaQOfyIUyoaJnFtYlM=
-			</data>
 			<key>hash2</key>
 			<data>
 			ih+t2xpkd4dzN24Zcp7XXz3XdYKOmpC9es/n/e5DfGs=
@@ -303,21 +283,13 @@
 		</dict>
 		<key>Assets.car</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			NRLq4DP9M600YdQIv+nPqCem99Q=
-			</data>
 			<key>hash2</key>
 			<data>
-			i5Lj7TtozlL36a6JETTb8OpU916h5Li0Y18Re3jsm6U=
+			fOHz4lYABYWuJMKOGkczS7zqhxN/y6x/JhTJHqmJdT4=
 			</data>
 		</dict>
 		<key>Headers/AIDNotification.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			NhXnBtIB1rP27sWOXsEU9BxSZqU=
-			</data>
 			<key>hash2</key>
 			<data>
 			dBO8jXFd6+ZJ+P855yPYfIqHdjePVZqbld/DRDXUSZo=
@@ -325,10 +297,6 @@
 		</dict>
 		<key>Headers/AIDPage.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+E6dOYxOjSicAOusPEetXIXSJCE=
-			</data>
 			<key>hash2</key>
 			<data>
 			rujM31rD9RVuvFNsgmKhBPXSzmq0rtb40Mtb2FMJTOw=
@@ -336,10 +304,6 @@
 		</dict>
 		<key>Headers/AIDUserInfoKey.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Pj3niFggqrjVEJ2mM8KbmI2dPr0=
-			</data>
 			<key>hash2</key>
 			<data>
 			fqNZVsQ7IMrFJuOU0gvwsLqSxQFxKFwnodTbqNuseDk=
@@ -347,10 +311,6 @@
 		</dict>
 		<key>Headers/AIQDataTrackingConfiguration.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Qh99i748mJSomy9+biPEqZSGYqM=
-			</data>
 			<key>hash2</key>
 			<data>
 			PDbViG+a8N4zDjx0lKtvE4Xq4a2fjM+WJOemREu1xj0=
@@ -358,10 +318,6 @@
 		</dict>
 		<key>Headers/AIQInAppCondition.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			bNVMKMTRrt129dEbydfdKjNpJwA=
-			</data>
 			<key>hash2</key>
 			<data>
 			ezMSGVR9DcLpVVErTUoTrgS55A9IwLno6WSxaIsn8Uw=
@@ -369,10 +325,6 @@
 		</dict>
 		<key>Headers/AIQMutableOrderedDictionary.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ESjVQ+VYpI56VQbgJAdfW5vbRok=
-			</data>
 			<key>hash2</key>
 			<data>
 			FfXNLbo/rZ9BFWXcELmH+dldDvf+2sXJNDjVoLwLmkw=
@@ -380,10 +332,6 @@
 		</dict>
 		<key>Headers/AIQP+ReactNative.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			q3YqOyeY5H3Ksrofw6Dh9gYa5q8=
-			</data>
 			<key>hash2</key>
 			<data>
 			ypvXbqHYfEdG/1mpsgqoiYHtgrxpQHq9Z84ZKrXEXvA=
@@ -391,10 +339,6 @@
 		</dict>
 		<key>Headers/AIQP.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			czSNcQCfpK6K3vO91ABAA4fmDac=
-			</data>
 			<key>hash2</key>
 			<data>
 			fy/jfT3QJPh20YelwiZbwvU3IV8QLRuxI2Bgmjhq/WM=
@@ -402,32 +346,20 @@
 		</dict>
 		<key>Headers/AiquaSDKImpl.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ULgTuOgoL4vchX1ba4oI4o07HM4=
-			</data>
 			<key>hash2</key>
 			<data>
-			WzqCwjXs8bt5JZC2w1hjjEs6nmN7b1hRys5KZyvTvHA=
+			2yHO7+LRJUiBioSmskN/pLdKhgOshs93VN1Zj4I+i7E=
 			</data>
 		</dict>
 		<key>Headers/Appier-Swift.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			PlsO0GGkuaWFhT1l1Z2DkYsRHx0=
-			</data>
 			<key>hash2</key>
 			<data>
-			LG/awpHBb7nJoq6a0YASY1t5cP5Mabvg9UjNxQnrYVk=
+			wNfrXsjTISZbY1I9NEOV8I2201kZXOeAb0wpB7OxGtM=
 			</data>
 		</dict>
 		<key>Headers/Appier.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			51BmjcmmAXP6Zoq+5d92J6n9xFY=
-			</data>
 			<key>hash2</key>
 			<data>
 			uCZo7j/nwQ5eOuw5TTtPo4X6FgjCQ9Dk7jjuNn13Pb4=
@@ -435,10 +367,6 @@
 		</dict>
 		<key>Headers/AppierError.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			feQl+ODRYFhZ/oy6p3RsFJkLo5w=
-			</data>
 			<key>hash2</key>
 			<data>
 			W0Z9cxPd6VtYCG+gcacoFHx+ofKHueprdSG8OGM01ZQ=
@@ -446,10 +374,6 @@
 		</dict>
 		<key>Headers/AppierQGSdk+CrossPlatformFramework.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			CBJwbH5DzCmkITSfUwsD2wUxj9c=
-			</data>
 			<key>hash2</key>
 			<data>
 			nkzMjHoWKcPjZahqdDwemEkGl6cODenV/ha0eyTEE8o=
@@ -457,21 +381,13 @@
 		</dict>
 		<key>Headers/AppierQGSdk.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GiZmdglI5TL6JFtahJKoeUMXZsA=
-			</data>
 			<key>hash2</key>
 			<data>
-			R8q2hwUAwivaBGNSb/hDiwGQScY34UHNDqhg4mkjmpU=
+			bQ3/ELRv1Kp3AnUjQGtcef3v+FSIqa/kubRfW+WPAOo=
 			</data>
 		</dict>
 		<key>Headers/AsyncResult.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wEndMBFD0q7AExrsoxbf4wSCyj0=
-			</data>
 			<key>hash2</key>
 			<data>
 			XR1IiHiFUj468yrQTzmlkOIBDqYTWU5PjyLGzg/mOzk=
@@ -479,10 +395,6 @@
 		</dict>
 		<key>Headers/QGImageManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ePN+xSQNlhjTRac8TUusWJtA15Q=
-			</data>
 			<key>hash2</key>
 			<data>
 			8QXIMLx6042af1y8n0sFJ3sqWpx1PmJ5EE8E0tDvT1M=
@@ -490,10 +402,6 @@
 		</dict>
 		<key>Headers/QGInApp.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ig/todLrkG+dJezlBinzodWrufY=
-			</data>
 			<key>hash2</key>
 			<data>
 			g/kxHABoi/5FSKaxEwjqKc2ORnQIoy2hGdougyhnhx8=
@@ -501,10 +409,6 @@
 		</dict>
 		<key>Headers/QGInAppDisplayManager.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			0HnHRXxgO49aUYEi6/DVdjereeA=
-			</data>
 			<key>hash2</key>
 			<data>
 			BjXIP+f7uMW0az25PfjPEo0l5nvpDlOEd+LjZOnhjCo=
@@ -512,10 +416,6 @@
 		</dict>
 		<key>Headers/QGInbox.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6tmSpFBzVuL5CHwv/BsDGGW5m3Q=
-			</data>
 			<key>hash2</key>
 			<data>
 			PRIfQlK9cY7DJFy4ASF7xi8TGYRQVAp1XMal7E15jB4=
@@ -523,10 +423,6 @@
 		</dict>
 		<key>Headers/QGNotificationContentViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			F1Vts1BllNoFHow74LEvcIU4Pvw=
-			</data>
 			<key>hash2</key>
 			<data>
 			mBwLv2IidlUlNdRAg7YTubIcR7RmqbxUjidRvqPuwfM=
@@ -534,32 +430,20 @@
 		</dict>
 		<key>Headers/QGNotificationSdk.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ToydtJ5gnkle+ZIMQD3Gq/WZS0o=
-			</data>
 			<key>hash2</key>
 			<data>
-			n8Lk01KYEM7wp/Xv5VEhajsrfnoy7+/xxs8VpwDYlR0=
+			vn9MDsthllOZUYGqk8nPszWnK9f851NJP9AywfdaKf4=
 			</data>
 		</dict>
 		<key>Headers/QGNotificationService.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			8nquyx9CrIfImaUtU9wjwCq+zzk=
-			</data>
 			<key>hash2</key>
 			<data>
-			z4zoM7g8rYr79dg6+ybMgNHUeZJfL9o8OvCAY49S+MA=
+			OtGoFz7wcsffyKUT7r5RlJyUlZSIUS2o5yX6XLoy+5o=
 			</data>
 		</dict>
 		<key>Headers/QGSdk.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/j/RerTTVM8tS/OI2eHbDF+p/Dk=
-			</data>
 			<key>hash2</key>
 			<data>
 			Gb5PUUSr8UemUMhHs9d4/9sEp55goJu1MwcLsQd/bQc=
@@ -567,10 +451,6 @@
 		</dict>
 		<key>Headers/SwiftMediator.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/TylB13al5x11mD9F9Us9CHWt0Q=
-			</data>
 			<key>hash2</key>
 			<data>
 			HbH4KJDMjBWfVaAcDEWdhRkqovsizQBKFuHaaqAZCTM=
@@ -578,10 +458,6 @@
 		</dict>
 		<key>Headers/iCarousel.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+TMcOXKsINXjXJWkeH4XstUUAGE=
-			</data>
 			<key>hash2</key>
 			<data>
 			AWnIU6Rp/CEHrGBo3hsvD1xn2a+ymxKeoET43MqeAWU=
@@ -589,120 +465,76 @@
 		</dict>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			KXNL1i3xFC4sIjrGLxjPQsL6Bss=
-			</data>
 			<key>hash2</key>
 			<data>
-			DBrxIY/fYqsRrSMAff/5K/fH18J7kV+z4ARgeD6OqTs=
+			XPvvEvELzEZ5jJ6FukGxm8cFQ9NcOjfFr7bK5pMhGoM=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			gfZJNbStYDzPQ0Ixmc7XBmJXjOc=
-			</data>
 			<key>hash2</key>
 			<data>
-			6YpclJcoSwZmZM7afMykz373bNuS2+S0AO0bOqG0qqk=
+			YIYQuyBsv9gdYjNQ67tVcQAObXwefldBVxQquGAz9ew=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			gjnyhR3yCkdl4kFrxCBKWTmtqlQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			0gvngHMxk2Hb0KvwnfwDbLf23hK2uATaIeND5QUdRDg=
+			Zs9SJJ8vd/yipPbjU6dkAhDj799v32Q1EG0cL/fG5wg=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			eicXVZN+H0tKveS3h6BRie6MtWI=
-			</data>
 			<key>hash2</key>
 			<data>
-			8DO+aPKiuCUPpZB7IvrJqIWrgEgfmaWzcD6qEEzYLAk=
+			i3bgVL4XE/W6LzidTOW3LCe9cxyNnbW0Mn2i+3CdCyE=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			uNnpYequ6X0WOgcdGIYFDUsA6QQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			6D+6l112vq6MjlsEMB+uIQBoICKhVQGtfhU8ZUnqJmc=
+			NYRKHPISSXBjN9P1tv+70i5atXWroMdW4Yzd0WYX20o=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			KXNL1i3xFC4sIjrGLxjPQsL6Bss=
-			</data>
 			<key>hash2</key>
 			<data>
-			DBrxIY/fYqsRrSMAff/5K/fH18J7kV+z4ARgeD6OqTs=
+			XPvvEvELzEZ5jJ6FukGxm8cFQ9NcOjfFr7bK5pMhGoM=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wfSF7wKNasFEJKfg+Njm+ku0qq8=
-			</data>
 			<key>hash2</key>
 			<data>
-			bNdSLuKh7fyAAZ/CBPmTtfl+vd5rnMohTP9+qAStQ1s=
+			xDpj3PIjRjga6ctpCiaQMwlJo+OXB/LElq7rFz3hn8Q=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			J3Sdd0QE2R0qqvLfOvZxXu8vbQs=
-			</data>
 			<key>hash2</key>
 			<data>
-			rhn1g9UFRBEAzuZQc0ZjbEhkhQk9SqAPlRBVCfHPcqU=
+			nusXybiVr0gMkfgVTYUxaKfllZVIC/B2ehTFHzOtkYs=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			9GfgsouiAMSLo6PNBq30fdZAxy8=
-			</data>
 			<key>hash2</key>
 			<data>
-			/uHjkiLycx0BoN99b3RgLxANXYLgsxRqO5IYHuRnl7c=
+			jfQTyK5P3BRKALEP7XQe9fNx0XTYmFxGUZmDT4q1al0=
 			</data>
 		</dict>
 		<key>Modules/Appier.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			O1VkTxDKR/XYEznbJ3JFAoLlXDQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			u1XgCs0caEj1LQVqq82TXfkpd9z0UmK4jCnGSrTy8Hs=
+			2dRSlcgKEBvAUQRAgDk0jNJYt6hVqtyPCcn4s7tK+2E=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/y/Mtir2Ur+DoE9NMpS08hsX/V4=
-			</data>
 			<key>hash2</key>
 			<data>
 			ZiekVOD+m65QGtGPe0LujTGph5YaZsZDchS5dLduPes=
@@ -710,10 +542,6 @@
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			w8jOJHk9Nl+pTNWGOa3S9UXLuls=
-			</data>
 			<key>hash2</key>
 			<data>
 			5paLQAiYQ9rAsjUyeSHdV17yINFIW5sdQ98520FsRys=
@@ -721,10 +549,6 @@
 		</dict>
 		<key>aideal-click.js</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			DjxtDv8sF8QjC80J/jo+ZXcADh8=
-			</data>
 			<key>hash2</key>
 			<data>
 			Yz4mXcGtuGjxBtGY0Mqg+Z4USRLsCiTyjVlxf4/bpbA=
@@ -732,10 +556,6 @@
 		</dict>
 		<key>aideal-copy.js</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			PMkm5I27pOIFDDkMoYV8HFMUIOE=
-			</data>
 			<key>hash2</key>
 			<data>
 			Kt/jnubCqDJHEqSKfGgSIiWKufqZ4ocE0g3l1RtVuJA=
@@ -743,10 +563,6 @@
 		</dict>
 		<key>aideal-dismiss.js</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			xil8kEuY8ZnkGUm1AOWEo+xt1V8=
-			</data>
 			<key>hash2</key>
 			<data>
 			bBIcwfyXT6xMK/HF5cU5sNHjk75EZ7FE4YJ+i/s3TAQ=
@@ -754,10 +570,6 @@
 		</dict>
 		<key>aideal-inject.js</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			NKI8NGWYR6t4K/fEyezFiHqLY7Y=
-			</data>
 			<key>hash2</key>
 			<data>
 			5+Nvgc76djD5dkmtQT+Lh/3INUzx5LjieioZzBeOgRA=
@@ -765,10 +577,6 @@
 		</dict>
 		<key>aideal-measure.js</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TsFw7KeQb+4pglrbm625Fx8udyI=
-			</data>
 			<key>hash2</key>
 			<data>
 			3A7GaLNX/MD/DvsgsyXASrcogiGUCKI0S5xzQ+21jLY=
@@ -776,10 +584,6 @@
 		</dict>
 		<key>en.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			mXx2x+hYxVHZUSC7lAT8Vk03wOI=
-			</data>
 			<key>hash2</key>
 			<data>
 			0AqkGkrA5eohmXYgQsJpKPI88cUO4lOoCG6UOcYjjas=
@@ -789,10 +593,6 @@
 		</dict>
 		<key>ja.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ZFJqM+/s+RO70N/TeCKq1yg+C5o=
-			</data>
 			<key>hash2</key>
 			<data>
 			H7j+DpENYrYbsfUhVa2nrXIaaRO2aVS/Vos4HPSIXbE=
@@ -802,10 +602,6 @@
 		</dict>
 		<key>layout_large.html</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Eh1kgd+VHQjt5Jugj2ogedL5CIA=
-			</data>
 			<key>hash2</key>
 			<data>
 			wjVxPWflVwh1a6ToEGaXamh0zyfvPlZGyA9ncQf+PJw=
@@ -813,10 +609,6 @@
 		</dict>
 		<key>layout_medium.html</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			0rrKd+xB3udtOT9UmaZH0YUXIrY=
-			</data>
 			<key>hash2</key>
 			<data>
 			0ugQWNog5CS5t6UbQSd6jUTPyDODZmcIHEcxB4qFZOA=
@@ -824,10 +616,6 @@
 		</dict>
 		<key>layout_small.html</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Uw3uKfylZU4YnjSt6hJsf20+UlY=
-			</data>
 			<key>hash2</key>
 			<data>
 			CUqDk+Xw6orbtfSOV7qRNQhyu3UUbABqII/zAlJUB5U=
@@ -835,10 +623,6 @@
 		</dict>
 		<key>qg_close_button.png</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			8hzt45QPPA3BHofffw52RWSEv4o=
-			</data>
 			<key>hash2</key>
 			<data>
 			rVuZ/Z5hYzFRUuydbBq7I61Dp/NBxNkxaSO1elf7iKY=
@@ -846,10 +630,6 @@
 		</dict>
 		<key>zh-Hant.lproj/Localizable.strings</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Gb1xw5QW9Ghfrd32pmRcyQXiLc0=
-			</data>
 			<key>hash2</key>
 			<data>
 			tlQ1E6lrgUgH13IARqOi/0L4oy8cnq+n3WCFMYLeHA4=

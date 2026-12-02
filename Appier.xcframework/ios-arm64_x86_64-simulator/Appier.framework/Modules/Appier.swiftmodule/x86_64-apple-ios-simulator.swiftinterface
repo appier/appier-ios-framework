@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
-// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Appier
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Appier
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
 import AdSupport
 import AppTrackingTransparency
@@ -95,8 +95,7 @@ extension Appier.AIDAction : Swift.RawRepresentable {
   @objc public func setAllowsBadgeDisplay(_ flag: Swift.Bool)
   @objc public func setInsetsFromArea(_ insets: UIKit.UIEdgeInsets)
   @objc public func setBadgeDisplayAreaToInsideLayoutGuides()
-  @objc @available(iOS 11, *)
-  public func setBadgeDisplayAreaToSafeArea()
+  @objc public func setBadgeDisplayAreaToSafeArea()
   @objc public func setBadgeDisplayAreaToScreen()
   @objc public func setBadgeDisplayArea(_ rect: CoreFoundation.CGRect)
   @objc(offsetBadgePositionByX:Y:) public func offsetBadgePositionBy(x: CoreFoundation.CGFloat, y: CoreFoundation.CGFloat)
@@ -863,10 +862,8 @@ extension Appier.AIQLocationManager : CoreLocation.CLLocationManagerDelegate {
   @objc var didMigrateData2Archive: Swift.Bool { get set }
 }
 @objc @_inheritsConvenienceInitializers @objcMembers final public class Aiqua : ObjectiveC.NSObject {
-  @objc @available(iOS 10.0, *)
-  final public func setCarouselNotificationCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?)
-  @objc @available(iOS 10.0, *)
-  final public func getSliderPushActionCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?) -> UserNotifications.UNNotificationCategory
+  @objc final public func setCarouselNotificationCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?)
+  @objc final public func getSliderPushActionCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?) -> UserNotifications.UNNotificationCategory
   @objc final public func setUniversalLinkDomains(_ domains: [Swift.String])
   @objc final public func getRecommendation(scenarioId: Swift.String, queryParameters: [Swift.String : Any]?, completionHandler: @escaping (Any?) -> Swift.Void)
   @objc final public func getRecommendation(scenarioId: Swift.String, productId: Swift.String?, queryParameters: [Swift.String : Any]?, completionHandler: @escaping (Any?) -> Swift.Void)
@@ -1109,10 +1106,8 @@ extension Appier.AIQUtility {
   @objc public static func application(_ application: UIKit.UIApplication, didFinishLaunchingWithOptions launchOptions: [UIKit.UIApplication.LaunchOptionsKey : Any])
   @objc public static func application(_ application: UIKit.UIApplication, didReceiveRemoteNotification userInfo: [Swift.AnyHashable : Any])
   @objc public static func application(_ application: UIKit.UIApplication, didReceiveRemoteNotification userInfo: [Swift.AnyHashable : Any], fetchCompletionHandler: @escaping (UIKit.UIBackgroundFetchResult) -> Swift.Void)
-  @objc @available(iOS 10.0, *)
-  public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, didReceiveNotificationResponse response: UserNotifications.UNNotificationResponse)
-  @objc @available(iOS 10.0, *)
-  public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, willPresent notification: UserNotifications.UNNotification)
+  @objc public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, didReceiveNotificationResponse response: UserNotifications.UNNotificationResponse)
+  @objc public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, willPresent notification: UserNotifications.UNNotification)
   @objc public static func setPushNotificationNotifierDelegate(_ delegate: (any Appier.APRPushNotificationNotifierDelegate)?)
   @objc public static func setAPNSToken(_ token: Foundation.Data)
   @objc public static func setFCMToken(_ token: Swift.String?)
@@ -1149,7 +1144,6 @@ public struct BadgeConfiguration {
 public enum BadgeDisplayArea {
   @available(iOS, deprecated: 11)
   case insideLayoutGuides
-  @available(iOS 11, *)
   case safeArea
   case screen
   case custom(CoreFoundation.CGRect)
@@ -2298,6 +2292,9 @@ extension Appier.LoggedEventEntity {
     @objc set
   }
 }
+extension Appier.LoggedEventEntity : Swift.Identifiable {
+  public typealias ID = Swift.ObjectIdentifier
+}
 @_inheritsConvenienceInitializers @objc(LoggedEventEntityV2) public class LoggedEventEntityV2 : CoreData.NSManagedObject {
   @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
   @objc deinit
@@ -2316,6 +2313,9 @@ extension Appier.LoggedEventEntityV2 {
     @objc get
     @objc set
   }
+}
+extension Appier.LoggedEventEntityV2 : Swift.Identifiable {
+  public typealias ID = Swift.ObjectIdentifier
 }
 extension Appier.DataType : Swift.Equatable {}
 extension Appier.DataType : Swift.Hashable {}

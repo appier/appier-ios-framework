@@ -1088,7 +1088,7 @@ SWIFT_CLASS_NAMED("AiDealConfiguration")
 - (void)setAllowsBadgeDisplay:(BOOL)flag;
 - (void)setInsetsFromArea:(UIEdgeInsets)insets;
 - (void)setBadgeDisplayAreaToInsideLayoutGuides;
-- (void)setBadgeDisplayAreaToSafeArea SWIFT_AVAILABILITY(ios,introduced=11);
+- (void)setBadgeDisplayAreaToSafeArea;
 - (void)setBadgeDisplayAreaToScreen;
 - (void)setBadgeDisplayArea:(CGRect)rect;
 - (void)offsetBadgePositionByX:(CGFloat)x Y:(CGFloat)y;
@@ -1157,8 +1157,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) NSNotificationName _
 @class NSUserActivity;
 SWIFT_CLASS("_TtC6Appier5Aiqua")
 @interface Aiqua : NSObject
-- (void)setCarouselNotificationCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle SWIFT_AVAILABILITY(ios,introduced=10.0);
-- (UNNotificationCategory * _Nonnull)getSliderPushActionCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle SWIFT_WARN_UNUSED_RESULT SWIFT_AVAILABILITY(ios,introduced=10.0);
+- (void)setCarouselNotificationCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle;
+- (UNNotificationCategory * _Nonnull)getSliderPushActionCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle SWIFT_WARN_UNUSED_RESULT;
 - (void)setUniversalLinkDomains:(NSArray<NSString *> * _Nonnull)domains;
 - (void)getRecommendationWithScenarioId:(NSString * _Nonnull)scenarioId queryParameters:(NSDictionary<NSString *, id> * _Nullable)queryParameters completionHandler:(void (^ _Nonnull)(id _Nullable))completionHandler;
 - (void)getRecommendationWithScenarioId:(NSString * _Nonnull)scenarioId productId:(NSString * _Nullable)productId queryParameters:(NSDictionary<NSString *, id> * _Nullable)queryParameters completionHandler:(void (^ _Nonnull)(id _Nullable))completionHandler;
@@ -1320,7 +1320,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) NSUInteger flushInterval;)
 ///     Do NOT also call from AppDelegate
 ///   </li>
 /// </ul>
-/// <em>For AppDelegate-based apps (iOS 12 and earlier):</em>
+/// <em>For apps that do not adopt the UIScene lifecycle:</em>
 /// <ul>
 ///   <li>
 ///     Call from <code>AppDelegate.application(_:didFinishLaunchingWithOptions:)</code>
@@ -1330,8 +1330,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) NSUInteger flushInterval;)
 + (void)application:(UIApplication * _Nonnull)application didFinishLaunchingWithOptions:(NSDictionary<UIApplicationLaunchOptionsKey, id> * _Nonnull)launchOptions;
 + (void)application:(UIApplication * _Nonnull)application didReceiveRemoteNotification:(NSDictionary * _Nonnull)userInfo;
 + (void)application:(UIApplication * _Nonnull)application didReceiveRemoteNotification:(NSDictionary * _Nonnull)userInfo fetchCompletionHandler:(void (^ _Nonnull)(UIBackgroundFetchResult))fetchCompletionHandler;
-+ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center didReceiveNotificationResponse:(UNNotificationResponse * _Nonnull)response SWIFT_AVAILABILITY(ios,introduced=10.0);
-+ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center willPresent:(UNNotification * _Nonnull)notification SWIFT_AVAILABILITY(ios,introduced=10.0);
++ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center didReceiveNotificationResponse:(UNNotificationResponse * _Nonnull)response;
++ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center willPresent:(UNNotification * _Nonnull)notification;
 /// Registers a push notification notifier delegate.
 /// Use this method to register an object that conforms to the <code>AIQPushNotificationNotifierDelegate</code>.
 /// The system will notify this notifier when relevant push notifications are received.
@@ -1931,13 +1931,13 @@ SWIFT_CLASS_NAMED("Logger")
 @end
 
 @interface APRLogger (SWIFT_EXTENSION(Appier))
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaNotificationLogger;)
-+ (APRLogger * _Nonnull)aiquaNotificationLogger SWIFT_WARN_UNUSED_RESULT;
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaLogger;)
++ (APRLogger * _Nonnull)aiquaLogger SWIFT_WARN_UNUSED_RESULT;
 @end
 
 @interface APRLogger (SWIFT_EXTENSION(Appier))
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaLogger;)
-+ (APRLogger * _Nonnull)aiquaLogger SWIFT_WARN_UNUSED_RESULT;
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaNotificationLogger;)
++ (APRLogger * _Nonnull)aiquaNotificationLogger SWIFT_WARN_UNUSED_RESULT;
 @end
 
 @interface NSString (SWIFT_EXTENSION(Appier))
@@ -3628,7 +3628,7 @@ SWIFT_CLASS_NAMED("AiDealConfiguration")
 - (void)setAllowsBadgeDisplay:(BOOL)flag;
 - (void)setInsetsFromArea:(UIEdgeInsets)insets;
 - (void)setBadgeDisplayAreaToInsideLayoutGuides;
-- (void)setBadgeDisplayAreaToSafeArea SWIFT_AVAILABILITY(ios,introduced=11);
+- (void)setBadgeDisplayAreaToSafeArea;
 - (void)setBadgeDisplayAreaToScreen;
 - (void)setBadgeDisplayArea:(CGRect)rect;
 - (void)offsetBadgePositionByX:(CGFloat)x Y:(CGFloat)y;
@@ -3697,8 +3697,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) NSNotificationName _
 @class NSUserActivity;
 SWIFT_CLASS("_TtC6Appier5Aiqua")
 @interface Aiqua : NSObject
-- (void)setCarouselNotificationCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle SWIFT_AVAILABILITY(ios,introduced=10.0);
-- (UNNotificationCategory * _Nonnull)getSliderPushActionCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle SWIFT_WARN_UNUSED_RESULT SWIFT_AVAILABILITY(ios,introduced=10.0);
+- (void)setCarouselNotificationCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle;
+- (UNNotificationCategory * _Nonnull)getSliderPushActionCategoryWithNextButtonTitle:(NSString * _Nullable)nextButtonTitle openAppButtonTitle:(NSString * _Nullable)openAppButtonTitle SWIFT_WARN_UNUSED_RESULT;
 - (void)setUniversalLinkDomains:(NSArray<NSString *> * _Nonnull)domains;
 - (void)getRecommendationWithScenarioId:(NSString * _Nonnull)scenarioId queryParameters:(NSDictionary<NSString *, id> * _Nullable)queryParameters completionHandler:(void (^ _Nonnull)(id _Nullable))completionHandler;
 - (void)getRecommendationWithScenarioId:(NSString * _Nonnull)scenarioId productId:(NSString * _Nullable)productId queryParameters:(NSDictionary<NSString *, id> * _Nullable)queryParameters completionHandler:(void (^ _Nonnull)(id _Nullable))completionHandler;
@@ -3860,7 +3860,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) NSUInteger flushInterval;)
 ///     Do NOT also call from AppDelegate
 ///   </li>
 /// </ul>
-/// <em>For AppDelegate-based apps (iOS 12 and earlier):</em>
+/// <em>For apps that do not adopt the UIScene lifecycle:</em>
 /// <ul>
 ///   <li>
 ///     Call from <code>AppDelegate.application(_:didFinishLaunchingWithOptions:)</code>
@@ -3870,8 +3870,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) NSUInteger flushInterval;)
 + (void)application:(UIApplication * _Nonnull)application didFinishLaunchingWithOptions:(NSDictionary<UIApplicationLaunchOptionsKey, id> * _Nonnull)launchOptions;
 + (void)application:(UIApplication * _Nonnull)application didReceiveRemoteNotification:(NSDictionary * _Nonnull)userInfo;
 + (void)application:(UIApplication * _Nonnull)application didReceiveRemoteNotification:(NSDictionary * _Nonnull)userInfo fetchCompletionHandler:(void (^ _Nonnull)(UIBackgroundFetchResult))fetchCompletionHandler;
-+ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center didReceiveNotificationResponse:(UNNotificationResponse * _Nonnull)response SWIFT_AVAILABILITY(ios,introduced=10.0);
-+ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center willPresent:(UNNotification * _Nonnull)notification SWIFT_AVAILABILITY(ios,introduced=10.0);
++ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center didReceiveNotificationResponse:(UNNotificationResponse * _Nonnull)response;
++ (void)userNotificationCenter:(UNUserNotificationCenter * _Nonnull)center willPresent:(UNNotification * _Nonnull)notification;
 /// Registers a push notification notifier delegate.
 /// Use this method to register an object that conforms to the <code>AIQPushNotificationNotifierDelegate</code>.
 /// The system will notify this notifier when relevant push notifications are received.
@@ -4471,13 +4471,13 @@ SWIFT_CLASS_NAMED("Logger")
 @end
 
 @interface APRLogger (SWIFT_EXTENSION(Appier))
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaNotificationLogger;)
-+ (APRLogger * _Nonnull)aiquaNotificationLogger SWIFT_WARN_UNUSED_RESULT;
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaLogger;)
++ (APRLogger * _Nonnull)aiquaLogger SWIFT_WARN_UNUSED_RESULT;
 @end
 
 @interface APRLogger (SWIFT_EXTENSION(Appier))
-SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaLogger;)
-+ (APRLogger * _Nonnull)aiquaLogger SWIFT_WARN_UNUSED_RESULT;
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) APRLogger * _Nonnull aiquaNotificationLogger;)
++ (APRLogger * _Nonnull)aiquaNotificationLogger SWIFT_WARN_UNUSED_RESULT;
 @end
 
 @interface NSString (SWIFT_EXTENSION(Appier))
