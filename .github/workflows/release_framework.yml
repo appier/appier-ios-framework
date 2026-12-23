@@ -13,14 +13,6 @@ on:
         default: false
         type: boolean
 
-      skip_deploy_pod_framework:
-        default: false
-        type: boolean
-
-      skip_deploy_pod_extension:
-        default: false
-        type: boolean
-
 jobs:
   prepare:
     runs-on: ubuntu-latest
@@ -80,42 +72,6 @@ jobs:
           bundle exec fastlane release is_prerelease:$is_prerelease
           echo "created=true" >> $GITHUB_OUTPUT
 
-  deploy_pod_framework:
-    needs: [prepare, create_release]
-    if: ${{ !failure() && needs.prepare.outputs.should_release == 'true' && !inputs.skip_deploy_pod_framework && (github.event_name == 'workflow_dispatch' || needs.create_release.result == 'success') }}
-    runs-on: macos-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup gem
-        uses: appier/appier-ios-framework/.github/actions/install_gem_dependencies@master
-        with:
-          gemfile_hash: ${{ hashFiles('**/Gemfile.lock') }}
-
-      - name: Deploy pods framework
-        env:
-          COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
-        run: bundle exec fastlane pods_framework
-
-  deploy_pod_extension:
-    needs: [prepare, create_release]
-    if: ${{ !failure() && needs.prepare.outputs.should_release == 'true' && !inputs.skip_deploy_pod_extension && (github.event_name == 'workflow_dispatch' || needs.create_release.result == 'success') }}
-    runs-on: macos-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup gem
-        uses: appier/appier-ios-framework/.github/actions/install_gem_dependencies@master
-        with:
-          gemfile_hash: ${{ hashFiles('**/Gemfile.lock') }}
-
-      - name: Deploy pods extension framework
-        env:
-          COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
-        run: bundle exec fastlane pods_extension_framework
-
   enable_dependent_workflows:
     needs: [prepare, create_release]
     if: needs.prepare.outputs.should_release == 'true' && needs.create_release.outputs.release_created == 'true'
@@ -138,7 +94,7 @@ jobs:
             "https://api.github.com/repos/plaxieappier/aiqua-ios-demo/actions/workflows/build_and_upload_demo_app.yml/enable"
 
   release_success_message:
-    needs: [deploy_pod_framework, deploy_pod_extension]
+    needs: [create_release]
     if: ${{ always() && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled') && !contains(needs.*.result, 'skipped') }}
     uses: ./.github/workflows/Send_message_to_slack.yml
     secrets: inherit
@@ -146,7 +102,7 @@ jobs:
       is_success: "true"
 
   release_fail_message:
-    needs: [deploy_pod_framework, deploy_pod_extension]
+    needs: [create_release]
     if: ${{ always() && contains(needs.*.result, 'failure') }}
     uses: ./.github/workflows/Send_message_to_slack.yml
     secrets: inherit
