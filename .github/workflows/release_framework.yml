@@ -51,7 +51,7 @@ jobs:
       release_created: ${{ steps.release.outputs.created }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup gem
         uses: appier/appier-ios-framework/.github/actions/install_gem_dependencies@master
