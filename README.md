@@ -1,20 +1,43 @@
 # AppierFramework
 
 [![CI Status](https://img.shields.io/travis/appier/AppierFramework.svg?style=flat)](https://travis-ci.org/appier/AppierFramework)
-[![Version](https://img.shields.io/cocoapods/v/AppierFramework.svg?style=flat)](https://cocoapods.org/pods/AppierFramework)
-[![License](https://img.shields.io/cocoapods/l/AppierFramework.svg?style=flat)](https://cocoapods.org/pods/AppierFramework)
-[![Platform](https://img.shields.io/cocoapods/p/AppierFramework.svg?style=flat)](https://cocoapods.org/pods/AppierFramework)
+[![Version](https://img.shields.io/github/v/release/appier/appier-ios-framework?style=flat)](https://github.com/appier/appier-ios-framework/releases)
+[![License](https://img.shields.io/github/license/appier/appier-ios-framework?style=flat)](LICENSE)
 
+## Requirements
+
+iOS 13.0 or later (AppierFramework 8.12.0 and later).
 
 ## Installation
 
-AppierFramework is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile under all your targets:
+### Swift Package Manager
 
+1. In Xcode, select **File > Add Package Dependencies...**.
+2. Enter the repository URL:
 
-```ruby
-pod 'AppierFramework'
-```
+   ```
+   https://github.com/appier/appier-ios-framework.git
+   ```
+
+3. Set the dependency rule to **Up to Next Major Version** with `8.12.0`.
+4. Add `AppierFramework` to your app target. If your app has notification
+   extensions, add `AppierExtensionFramework` to the extension targets.
+
+### Manual download
+
+Download `AppierFramework.zip` from the
+[latest release](https://github.com/appier/appier-ios-framework/releases/latest) page. It contains
+`Appier.xcframework` for your app target and `AppierExtension.xcframework` for your
+notification extension targets.
+
+For the full setup steps, see
+[Installing the iOS SDK](https://docs.aiqua.appier.com/docs/installing-the-appier-ios-sdk-v2).
+
+### CocoaPods
+
+New versions are no longer published to CocoaPods. The last version available there is
+8.11.3. To get 8.12.0 or later, remove `AppierFramework` and `AppierExtensionFramework`
+from your Podfile, run `pod install`, and use one of the methods above.
 
 ## Author
 
