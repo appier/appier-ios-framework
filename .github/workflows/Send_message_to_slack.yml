@@ -39,6 +39,7 @@ jobs:
       run: |
         # Initialize the original payload string with placeholders
         payload='{
+          "channel": "${{ vars.NOTIFY_SLACK_CHANNEL_ID }}",
           "blocks": [
             {
               "type": "section",
@@ -94,9 +95,10 @@ jobs:
 
     - name: Send GitHub Action trigger data to Slack workflow
       id: slack
-      uses: slackapi/slack-github-action@v1.26.0
+      uses: slackapi/slack-github-action@v3
       with:
-        channel-id: "${{ vars.NOTIFY_SLACK_CHANNEL_ID }}"
-        payload: "${{ env.PAYLOAD }}"
-      env:
-        SLACK_BOT_TOKEN: '${{ secrets.SLACK_BOT_OAUTH_TOKEN }}'
+        method: chat.postMessage
+        token: ${{ secrets.SLACK_BOT_OAUTH_TOKEN }}
+        # Without this a rejected message still leaves the step green.
+        errors: true
+        payload: ${{ env.PAYLOAD }}
