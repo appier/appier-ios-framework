@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/AppierExtension.framework/AppierExtension</key>
 		<data>
-		9tKPdZuwXOOKyK6CuCYHrSvP7uk=
+		zbMKCvpZjqEWZWjzJ3+Nh95srX8=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Headers/AppierError.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Headers/AppierExtension-Swift.h</key>
 		<data>
-		ZrwVBywwt3Ve+9X51PUxLC/9Ir8=
+		Y7POi2qlbB4ZlU9f0PojI56TCaw=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Headers/AppierExtension.h</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Headers/QGNotificationSdk.h</key>
 		<data>
-		p3tCZNt3Zqhpn+UGQdOotiovGxg=
+		6KAqkV23+PDHUG/CAcvLnq2IyLk=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Headers/QGNotificationService.h</key>
 		<data>
@@ -42,35 +42,47 @@
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Info.plist</key>
 		<data>
-		pcP8C1v7idhWoLs9+e3AjNQCTgM=
+		ovM7Ml5lzy8MMfpNcZIUbwbn3Iw=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		hTxCY2XGrpzSwWlRGa6QoJz2J6s=
+		4vGqgH4Bnby0scwtsp5mA+YxJQk=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		fhcemfzhJlEYvpp4l/31s0J/1lQ=
+		bGAL9N5VlT45sU2qiGhto4Cml7o=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		rqQs2BQ21dLxXV8PRivOXbdCUks=
+		03sYKaHcqCCzwmuSw2/b67oXQNE=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		RxqQR1m8gg5irH6K8NbCP1xdHOI=
+		ZGJii+FRvNV1yDaEFrOWmH3wBS8=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/Modules/module.modulemap</key>
 		<data>
-		FyLlj68jKEVQuIxKpb2df89LItk=
+		riaZ409KfwPaStvfNu7mxGWZsfI=
 		</data>
 		<key>ios-arm64/AppierExtension.framework/PrivacyInfo.xcprivacy</key>
 		<data>
 		rNhvzlfg2L9VX3Z85cHBljtOLM0=
 		</data>
+		<key>ios-arm64/dSYMs/AppierExtension.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		6g8y1wrEXSybgcnRUrwHiGgjyuQ=
+		</data>
+		<key>ios-arm64/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/DWARF/AppierExtension</key>
+		<data>
+		7g205Sl8O8/A1K0G3BEmOmtFccI=
+		</data>
+		<key>ios-arm64/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierExtension.yml</key>
+		<data>
+		u3HZOhnaiIq9gHNpIyp+FGItZMA=
+		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/AppierExtension</key>
 		<data>
-		pgOC2QpDj0Xt44p52B9KA0MjOEE=
+		1zA6Bs+NEOhe0IICRF9GI0rkw2E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AppierError.h</key>
 		<data>
@@ -78,7 +90,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AppierExtension-Swift.h</key>
 		<data>
-		vqgr/hryetfIpc7/wPPUvQurMV4=
+		qu0rOBE1NiAP9JKjP6ZJKMGm/Zg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AppierExtension.h</key>
 		<data>
@@ -94,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/QGNotificationSdk.h</key>
 		<data>
-		p3tCZNt3Zqhpn+UGQdOotiovGxg=
+		6KAqkV23+PDHUG/CAcvLnq2IyLk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/QGNotificationService.h</key>
 		<data>
@@ -106,43 +118,43 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Info.plist</key>
 		<data>
-		3sH5MUfIOJlfPj9tCmtmJsZSYpU=
+		hw8GSL8eSTzHOdcif9DWbcH4VHk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		hTxCY2XGrpzSwWlRGa6QoJz2J6s=
+		4vGqgH4Bnby0scwtsp5mA+YxJQk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		aq5QBuPYKse9Kj76AZMrvuZV4Fo=
+		jVl7iBDEBh6FMaYvUJvNxjMbeCM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		GFUF5jrnMxaL19sA0KuXu1N0lc0=
+		yxRFYgk0HvjUYCH+628QKgPfVPM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		6UApMBhMAj0SUgdQhkkSLsUo6/s=
+		g3NQNdnBW8MaEQQ8fMMkvYfVRnc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		hTxCY2XGrpzSwWlRGa6QoJz2J6s=
+		4vGqgH4Bnby0scwtsp5mA+YxJQk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qcOw1obH3lCFx4DxMFyvwMsHYqA=
+		bWRPFQM7Qw+7XVQFDHLAeNiacTM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xounT60EGVBzoeGIEgW+z2fO/eg=
+		yL3C8/onyxNkUeQ/lr9n34zxWIQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dsky++PijUfu42gQ5YhndGPn/8s=
+		0M/F2aPs4rAG2PSZOF6VsVUGVXs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/module.modulemap</key>
 		<data>
-		FyLlj68jKEVQuIxKpb2df89LItk=
+		riaZ409KfwPaStvfNu7mxGWZsfI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -150,28 +162,36 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/_CodeSignature/CodeResources</key>
 		<data>
-		8x6NHvX1LjEYpt/2YnB6K00qaHk=
+		UqvO+db0iKZKJKfXCa+wNgS4pOs=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		6g8y1wrEXSybgcnRUrwHiGgjyuQ=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/DWARF/AppierExtension</key>
+		<data>
+		uD2tc1Fp4Sfvxij4d2rbSpEh/UE=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierExtension.yml</key>
+		<data>
+		3NWrH1frFibHvJptNzyTimjvbPM=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/Relocations/x86_64/AppierExtension.yml</key>
+		<data>
+		L4so27kjDRa0awbRxCsk94q6UvA=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
 		<key>ios-arm64/AppierExtension.framework/AppierExtension</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			9tKPdZuwXOOKyK6CuCYHrSvP7uk=
-			</data>
 			<key>hash2</key>
 			<data>
-			4cFIOhVLhxMS7G/+2eBmFOurBpuGDrnYb9TKfYvN7c4=
+			1CZ9jxSXZ7St4aHwTjmjQK2cJWX9pjv2DQRbwE++4rU=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/AppierError.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			feQl+ODRYFhZ/oy6p3RsFJkLo5w=
-			</data>
 			<key>hash2</key>
 			<data>
 			W0Z9cxPd6VtYCG+gcacoFHx+ofKHueprdSG8OGM01ZQ=
@@ -179,21 +199,13 @@
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/AppierExtension-Swift.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ZrwVBywwt3Ve+9X51PUxLC/9Ir8=
-			</data>
 			<key>hash2</key>
 			<data>
-			UUb9KJTkSP7/ybm+Te4blOln4QMBaNrt7DsJ4ehbH6o=
+			ubuqgTOLW8tGUt+MJv5hj6rRrYp1HSvoJ6gcZfG1Z9s=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/AppierExtension.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			s6KJ96/1W961MZappwYBeHIP1ic=
-			</data>
 			<key>hash2</key>
 			<data>
 			R7djCjR+X+VM1QbhKHX9fTC4Fz4H4jb16WAgF90Py2U=
@@ -201,10 +213,6 @@
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/AsyncResult.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wEndMBFD0q7AExrsoxbf4wSCyj0=
-			</data>
 			<key>hash2</key>
 			<data>
 			XR1IiHiFUj468yrQTzmlkOIBDqYTWU5PjyLGzg/mOzk=
@@ -212,10 +220,6 @@
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/QGNotificationContentViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			S/ErMHNFEu9l+0uuwlwntBPxxAM=
-			</data>
 			<key>hash2</key>
 			<data>
 			yY60+PLbhUpoWP5z/kBmHfR+P/W3+dCUGX7hOVvJoqs=
@@ -223,21 +227,13 @@
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/QGNotificationSdk.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			p3tCZNt3Zqhpn+UGQdOotiovGxg=
-			</data>
 			<key>hash2</key>
 			<data>
-			OkOhNjuSUE3lRTFCE3a/6MjyxdqoN+BgfTrJ5rHa0i4=
+			MThs9LszgyErKNMWq+LQvUWM3hjwrvXgwKUnkGNJA9I=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/QGNotificationService.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			SzKvBPBWzrr4jX0J79ex7hpVOlg=
-			</data>
 			<key>hash2</key>
 			<data>
 			gr/6MgDGDd4AhoQElwLw6M25zhhjX5R0Bt9xjS15fys=
@@ -245,10 +241,6 @@
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Headers/iCarousel.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+TMcOXKsINXjXJWkeH4XstUUAGE=
-			</data>
 			<key>hash2</key>
 			<data>
 			AWnIU6Rp/CEHrGBo3hsvD1xn2a+ymxKeoET43MqeAWU=
@@ -256,98 +248,83 @@
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pcP8C1v7idhWoLs9+e3AjNQCTgM=
-			</data>
 			<key>hash2</key>
 			<data>
-			6toQnvBjOkgL6GdW67aSZJNQJ2ovxL2U4CFJZJyNCUU=
+			wzQgZeLafHikW+debJ1OOnX/5xwextVVgLyBbQUJndM=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			hTxCY2XGrpzSwWlRGa6QoJz2J6s=
-			</data>
 			<key>hash2</key>
 			<data>
-			52Iy6mANAyh1tJvoXRJvKOjfoNXEph+5fQqFjyLPK2U=
+			356cQLAXHsIHPbhyHcOR+7S/h5wwRONYPC29FQyn3PQ=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			fhcemfzhJlEYvpp4l/31s0J/1lQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			WGAhQtSEUZ0rZorTXA8T+pd6vzPVNnLnvNdeb6EieYA=
+			kC7Zgcv+/4Qjczl/ZG2kejTy8+HkykQjZirViHcEqRA=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			rqQs2BQ21dLxXV8PRivOXbdCUks=
-			</data>
 			<key>hash2</key>
 			<data>
-			8twU2X7nkDcQxr5LRLMeJhM2tIGrkfeAFBFJdaQrazE=
+			8DhVvIHf5Pw9Vr6B+s67pwOPl8CxFeDNOO7ObCqHqrk=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			RxqQR1m8gg5irH6K8NbCP1xdHOI=
-			</data>
 			<key>hash2</key>
 			<data>
-			w/9xXFaN/wsJes9PbVKea5ZqyBVctibhspKd5LH9XLU=
+			oN5kBbsDKYbGvumgDq1ieY/CfG6N9VhHUnwtq50DIYA=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			FyLlj68jKEVQuIxKpb2df89LItk=
-			</data>
 			<key>hash2</key>
 			<data>
-			75GbKSYO/PAIWFQN7sm9+LxxzfegaBii8+y19LT2jH0=
+			WYqGVqctua7IllcCWJL+u5PTFeiqQwoz2651i2MhoOo=
 			</data>
 		</dict>
 		<key>ios-arm64/AppierExtension.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			rNhvzlfg2L9VX3Z85cHBljtOLM0=
-			</data>
 			<key>hash2</key>
 			<data>
 			bpz0FLxAul93hWhjTWVtXTPHNEPEph5noY2MXrzwoZ4=
 			</data>
 		</dict>
-		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/AppierExtension</key>
+		<key>ios-arm64/dSYMs/AppierExtension.framework.dSYM/Contents/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pgOC2QpDj0Xt44p52B9KA0MjOEE=
-			</data>
 			<key>hash2</key>
 			<data>
-			mf6bEbgY+VnZWNgXQ++z7lzAgHcbk6FZEKTMyv71za0=
+			ft1qrve+Q6neWJQ/0TXkVUbbjXXPjuDk55io0HoPCpU=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/DWARF/AppierExtension</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NfV/1Vtwrx8IA2ojUX3JnjwHTFwes3YJvsysI2YL9jA=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierExtension.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8TMs8yP/rm1XBxl4znBRX/MKMCJyXupgkKBt65gBxqg=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/AppierExtension</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			mwpS/0MiCxCNENFx55TVVuiUxyjI8xTFqbXfnq6goo0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AppierError.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			feQl+ODRYFhZ/oy6p3RsFJkLo5w=
-			</data>
 			<key>hash2</key>
 			<data>
 			W0Z9cxPd6VtYCG+gcacoFHx+ofKHueprdSG8OGM01ZQ=
@@ -355,21 +332,13 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AppierExtension-Swift.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			vqgr/hryetfIpc7/wPPUvQurMV4=
-			</data>
 			<key>hash2</key>
 			<data>
-			dSTMjAxoTe/OYCDpef0zTqqNnrgMx7Q63Tqm4Dg4jIs=
+			Wx6umbIGPgBdd4fgoRuA0vISdiTDi+hnL0X5qimyevg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AppierExtension.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			s6KJ96/1W961MZappwYBeHIP1ic=
-			</data>
 			<key>hash2</key>
 			<data>
 			R7djCjR+X+VM1QbhKHX9fTC4Fz4H4jb16WAgF90Py2U=
@@ -377,10 +346,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/AsyncResult.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wEndMBFD0q7AExrsoxbf4wSCyj0=
-			</data>
 			<key>hash2</key>
 			<data>
 			XR1IiHiFUj468yrQTzmlkOIBDqYTWU5PjyLGzg/mOzk=
@@ -388,10 +353,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/QGNotificationContentViewController.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			S/ErMHNFEu9l+0uuwlwntBPxxAM=
-			</data>
 			<key>hash2</key>
 			<data>
 			yY60+PLbhUpoWP5z/kBmHfR+P/W3+dCUGX7hOVvJoqs=
@@ -399,21 +360,13 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/QGNotificationSdk.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			p3tCZNt3Zqhpn+UGQdOotiovGxg=
-			</data>
 			<key>hash2</key>
 			<data>
-			OkOhNjuSUE3lRTFCE3a/6MjyxdqoN+BgfTrJ5rHa0i4=
+			MThs9LszgyErKNMWq+LQvUWM3hjwrvXgwKUnkGNJA9I=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/QGNotificationService.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			SzKvBPBWzrr4jX0J79ex7hpVOlg=
-			</data>
 			<key>hash2</key>
 			<data>
 			gr/6MgDGDd4AhoQElwLw6M25zhhjX5R0Bt9xjS15fys=
@@ -421,10 +374,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Headers/iCarousel.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+TMcOXKsINXjXJWkeH4XstUUAGE=
-			</data>
 			<key>hash2</key>
 			<data>
 			AWnIU6Rp/CEHrGBo3hsvD1xn2a+ymxKeoET43MqeAWU=
@@ -432,120 +381,76 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			3sH5MUfIOJlfPj9tCmtmJsZSYpU=
-			</data>
 			<key>hash2</key>
 			<data>
-			X5ht3hb6LXACOuq9UhMRK3rHOBR48oIYkyc2gF3+01A=
+			dhlUgjAba8kwbxoIzcsfq7ux0omh6jZ5IOYAFwIp3hQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			hTxCY2XGrpzSwWlRGa6QoJz2J6s=
-			</data>
 			<key>hash2</key>
 			<data>
-			52Iy6mANAyh1tJvoXRJvKOjfoNXEph+5fQqFjyLPK2U=
+			356cQLAXHsIHPbhyHcOR+7S/h5wwRONYPC29FQyn3PQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			aq5QBuPYKse9Kj76AZMrvuZV4Fo=
-			</data>
 			<key>hash2</key>
 			<data>
-			PqMrctz+C6KTR/u4Py4M0Q0aDhw1ctE/lbAi0Wbx0/8=
+			j7YYN4A8H+II39sg2CXbkO35ZONWIMUsrI+GqlEb6+o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GFUF5jrnMxaL19sA0KuXu1N0lc0=
-			</data>
 			<key>hash2</key>
 			<data>
-			QtMRS+mmNrUx2xP2DrFeQb9c6Mw6UDV4lnWYcUP6LoM=
+			YVpXB9sK0fLTc0WnvB3xH7aJZsn546dXouPXnG3PqYI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6UApMBhMAj0SUgdQhkkSLsUo6/s=
-			</data>
 			<key>hash2</key>
 			<data>
-			xkjFTAJ7R6ih6TVE+VjDXhLcOJJwe1HcXGkhHB58KWA=
+			BsLArfxEVUc/khfzsNMtJUsp4jFDKagH5/+ofDwrjVY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			hTxCY2XGrpzSwWlRGa6QoJz2J6s=
-			</data>
 			<key>hash2</key>
 			<data>
-			52Iy6mANAyh1tJvoXRJvKOjfoNXEph+5fQqFjyLPK2U=
+			356cQLAXHsIHPbhyHcOR+7S/h5wwRONYPC29FQyn3PQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			qcOw1obH3lCFx4DxMFyvwMsHYqA=
-			</data>
 			<key>hash2</key>
 			<data>
-			botrP+HApjSLBSV71ZNK/l3nGPukDPlqyCsvjV69ldI=
+			UmzDP+e8A+iuMD3JlnEFpNhc9ukjW/6kSlN/dOixN3U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			xounT60EGVBzoeGIEgW+z2fO/eg=
-			</data>
 			<key>hash2</key>
 			<data>
-			try8ifOiDNhwfwFXHkbL/FPOe3SAF5As3qUNLY4yUGw=
+			lw86V5PUzo4UsWNZ1lYsHaVIB4dPhEEArlbMqfygh1Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/AppierExtension.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			dsky++PijUfu42gQ5YhndGPn/8s=
-			</data>
 			<key>hash2</key>
 			<data>
-			kJFYigNjJ6wpUd4MoqlHLeeQHaMU6ZlBFfHZWTrJCfg=
+			Wvt/YgSfHfWU7P9KnLmEMhhokiKo/6zy876mb9LHW+E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			FyLlj68jKEVQuIxKpb2df89LItk=
-			</data>
 			<key>hash2</key>
 			<data>
-			75GbKSYO/PAIWFQN7sm9+LxxzfegaBii8+y19LT2jH0=
+			WYqGVqctua7IllcCWJL+u5PTFeiqQwoz2651i2MhoOo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			rNhvzlfg2L9VX3Z85cHBljtOLM0=
-			</data>
 			<key>hash2</key>
 			<data>
 			bpz0FLxAul93hWhjTWVtXTPHNEPEph5noY2MXrzwoZ4=
@@ -553,13 +458,37 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AppierExtension.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			8x6NHvX1LjEYpt/2YnB6K00qaHk=
-			</data>
 			<key>hash2</key>
 			<data>
-			Ex6YoTP/0RhqgGCmob/O+6xeYISBFVznK0rNNksN+9w=
+			WmX+f9up0H3I7XV5WMBBypmCks1cHMw6SV7BRMdnEi4=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ft1qrve+Q6neWJQ/0TXkVUbbjXXPjuDk55io0HoPCpU=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/DWARF/AppierExtension</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			77BfVr16dClmewfVeEJHcIKrAac9MUYZRdGzTo4S6qA=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/Relocations/aarch64/AppierExtension.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			GkTFAOP0TAanJnqLiwRP1CbBXmHFKGFoe6ZyELAiIs4=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/AppierExtension.framework.dSYM/Contents/Resources/Relocations/x86_64/AppierExtension.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PV0fzcp6wXn3f4WqaVLHxW9L390+mH4FkmmR5bob08k=
 			</data>
 		</dict>
 	</dict>

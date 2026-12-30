@@ -7,5 +7,4 @@ framework module Appier {
 
 module Appier.Swift {
   header "Appier-Swift.h"
-  requires objc
 }

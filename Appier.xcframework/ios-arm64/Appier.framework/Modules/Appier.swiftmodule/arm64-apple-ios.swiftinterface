@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
-// swift-module-flags: -target arm64-apple-ios9.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Appier
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
+// swift-compiler-version: Apple Swift version 6.3.2 effective-5.10 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Appier
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
 import AdSupport
 import AppTrackingTransparency
 @_exported import Appier
@@ -95,8 +95,7 @@ extension Appier.AIDAction : Swift.RawRepresentable {
   @objc public func setAllowsBadgeDisplay(_ flag: Swift.Bool)
   @objc public func setInsetsFromArea(_ insets: UIKit.UIEdgeInsets)
   @objc public func setBadgeDisplayAreaToInsideLayoutGuides()
-  @objc @available(iOS 11, *)
-  public func setBadgeDisplayAreaToSafeArea()
+  @objc public func setBadgeDisplayAreaToSafeArea()
   @objc public func setBadgeDisplayAreaToScreen()
   @objc public func setBadgeDisplayArea(_ rect: CoreFoundation.CGRect)
   @objc(offsetBadgePositionByX:Y:) public func offsetBadgePositionBy(x: CoreFoundation.CGFloat, y: CoreFoundation.CGFloat)
@@ -259,8 +258,8 @@ extension Appier.AIDPageType : Swift.CaseIterable {
 extension Appier.AIQGeofenceManager : Appier.AIQGeofenceMonitoringDelegate {
   @objc dynamic public func didStartMonitoring(regionIdentifier: Swift.String)
   @objc dynamic public func monitoringDidFail(regionIdentifier: Swift.String?, error: any Swift.Error)
-  @objc dynamic public func didEnterRegion(identifier: Swift.String, location: CoreLocation.CLLocation)
-  @objc dynamic public func didExitRegion(identifier: Swift.String, location: CoreLocation.CLLocation)
+  @objc dynamic public func didEnterRegion(identifier: Swift.String, location: _LocationEssentials.CLLocation)
+  @objc dynamic public func didExitRegion(identifier: Swift.String, location: _LocationEssentials.CLLocation)
   @objc dynamic public func locationAuthorizationDidChange()
 }
 @objc @_hasMissingDesignatedInitializers @objcMembers @_Concurrency.MainActor @preconcurrency public class AIQInAppCloseButton : UIKit.UIButton {
@@ -274,7 +273,6 @@ extension Appier.AIQGeofenceManager : Appier.AIQGeofenceMonitoringDelegate {
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewWillAppear(_ animated: Swift.Bool)
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidDisappear(_ animated: Swift.Bool)
   @objc deinit
-  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewWillTransition(to size: CoreFoundation.CGSize, with coordinator: any UIKit.UIViewControllerTransitionCoordinator)
   @objc @_Concurrency.MainActor @preconcurrency public func prepareToBeDismissed()
 }
 extension Appier.AIQInAppCreativeStudioViewController {
@@ -296,6 +294,7 @@ extension Appier.AIQInAppCreativeStudioViewController {
 }
 @objc @objcMembers @_Concurrency.MainActor @preconcurrency public class AIQInAppCustomWebViewController : Appier.AIQInAppWebViewController {
   @objc @_Concurrency.MainActor @preconcurrency public init(inAppDataSource: any Appier.AIQInAppWebViewControllerDataSource, eventName: Swift.String, eventParam: [Swift.String : Any]?, eventLogger: any Appier.AIQEventLoggingProtocol, userProfileLogger: any Appier.AIQUserProfileLoggingProtocol, storage: any Appier.AIQInAppWebViewStorageProtocol)
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLayoutSubviews()
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
   @objc deinit
 }
@@ -342,6 +341,7 @@ extension Appier.AIQInAppCreativeStudioViewController {
   @objc deinit
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewWillAppear(_ animated: Swift.Bool)
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidDisappear(_ animated: Swift.Bool)
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewWillLayoutSubviews()
   @objc @_Concurrency.MainActor @preconcurrency public func setMainWindowSupportedOrientationMask(_ orientationMask: UIKit.UIInterfaceOrientationMask)
   @objc @_Concurrency.MainActor @preconcurrency public func inAppWebViewResize()
 }
@@ -727,8 +727,8 @@ extension Appier.AIQLocalStorage {
 @objc public protocol AIQGeofenceMonitoringDelegate {
   @objc func didStartMonitoring(regionIdentifier: Swift.String)
   @objc func monitoringDidFail(regionIdentifier: Swift.String?, error: any Swift.Error)
-  @objc func didEnterRegion(identifier: Swift.String, location: CoreLocation.CLLocation)
-  @objc func didExitRegion(identifier: Swift.String, location: CoreLocation.CLLocation)
+  @objc func didEnterRegion(identifier: Swift.String, location: _LocationEssentials.CLLocation)
+  @objc func didExitRegion(identifier: Swift.String, location: _LocationEssentials.CLLocation)
   @objc func locationAuthorizationDidChange()
 }
 @objc @_inheritsConvenienceInitializers @objcMembers public class AIQLocationManager : ObjectiveC.NSObject {
@@ -742,7 +742,7 @@ extension Appier.AIQLocationManager : CoreLocation.CLLocationManagerDelegate {
   @objc dynamic public func locationManager(_ manager: CoreLocation.CLLocationManager, didChangeAuthorization status: CoreLocation.CLAuthorizationStatus)
   @available(iOS 14.0, *)
   @objc dynamic public func locationManagerDidChangeAuthorization(_ manager: CoreLocation.CLLocationManager)
-  @objc dynamic public func locationManager(_ manager: CoreLocation.CLLocationManager, didUpdateLocations locations: [CoreLocation.CLLocation])
+  @objc dynamic public func locationManager(_ manager: CoreLocation.CLLocationManager, didUpdateLocations locations: [_LocationEssentials.CLLocation])
   @objc dynamic public func locationManager(_ manager: CoreLocation.CLLocationManager, didFailWithError error: any Swift.Error)
   @objc dynamic public func locationManager(_ manager: CoreLocation.CLLocationManager, didStartMonitoringFor region: CoreLocation.CLRegion)
   @objc dynamic public func locationManager(_ manager: CoreLocation.CLLocationManager, monitoringDidFailFor region: CoreLocation.CLRegion?, withError error: any Swift.Error)
@@ -863,10 +863,8 @@ extension Appier.AIQLocationManager : CoreLocation.CLLocationManagerDelegate {
   @objc var didMigrateData2Archive: Swift.Bool { get set }
 }
 @objc @_inheritsConvenienceInitializers @objcMembers final public class Aiqua : ObjectiveC.NSObject {
-  @objc @available(iOS 10.0, *)
-  final public func setCarouselNotificationCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?)
-  @objc @available(iOS 10.0, *)
-  final public func getSliderPushActionCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?) -> UserNotifications.UNNotificationCategory
+  @objc final public func setCarouselNotificationCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?)
+  @objc final public func getSliderPushActionCategory(nextButtonTitle: Swift.String?, openAppButtonTitle: Swift.String?) -> UserNotifications.UNNotificationCategory
   @objc final public func setUniversalLinkDomains(_ domains: [Swift.String])
   @objc final public func getRecommendation(scenarioId: Swift.String, queryParameters: [Swift.String : Any]?, completionHandler: @escaping (Any?) -> Swift.Void)
   @objc final public func getRecommendation(scenarioId: Swift.String, productId: Swift.String?, queryParameters: [Swift.String : Any]?, completionHandler: @escaping (Any?) -> Swift.Void)
@@ -1109,10 +1107,8 @@ extension Appier.AIQUtility {
   @objc public static func application(_ application: UIKit.UIApplication, didFinishLaunchingWithOptions launchOptions: [UIKit.UIApplication.LaunchOptionsKey : Any])
   @objc public static func application(_ application: UIKit.UIApplication, didReceiveRemoteNotification userInfo: [Swift.AnyHashable : Any])
   @objc public static func application(_ application: UIKit.UIApplication, didReceiveRemoteNotification userInfo: [Swift.AnyHashable : Any], fetchCompletionHandler: @escaping (UIKit.UIBackgroundFetchResult) -> Swift.Void)
-  @objc @available(iOS 10.0, *)
-  public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, didReceiveNotificationResponse response: UserNotifications.UNNotificationResponse)
-  @objc @available(iOS 10.0, *)
-  public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, willPresent notification: UserNotifications.UNNotification)
+  @objc public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, didReceiveNotificationResponse response: UserNotifications.UNNotificationResponse)
+  @objc public static func userNotificationCenter(_ center: UserNotifications.UNUserNotificationCenter, willPresent notification: UserNotifications.UNNotification)
   @objc public static func setPushNotificationNotifierDelegate(_ delegate: (any Appier.APRPushNotificationNotifierDelegate)?)
   @objc public static func setAPNSToken(_ token: Foundation.Data)
   @objc public static func setFCMToken(_ token: Swift.String?)
@@ -1149,7 +1145,6 @@ public struct BadgeConfiguration {
 public enum BadgeDisplayArea {
   @available(iOS, deprecated: 11)
   case insideLayoutGuides
-  @available(iOS 11, *)
   case safeArea
   case screen
   case custom(CoreFoundation.CGRect)
@@ -1690,12 +1685,12 @@ public enum ZeroDouble : Appier.DefaultValueProvider {
   @objc func userContentController(_ userContentController: WebKit.WKUserContentController, didReceiveScriptMessage message: WebKit.WKScriptMessage)
 }
 @objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objcMembers @_Concurrency.MainActor @preconcurrency public class QGWKWebView : WebKit.WKWebView {
-  @objc @_Concurrency.MainActor @preconcurrency public var delegate: (any Appier.QGWKScriptMessageHandler)?
+  @objc @_Concurrency.MainActor @preconcurrency weak public var delegate: (any Appier.QGWKScriptMessageHandler)?
   @_Concurrency.MainActor @preconcurrency @objc dynamic public init(frame: CoreFoundation.CGRect)
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public init(frame: CoreFoundation.CGRect, configuration: WebKit.WKWebViewConfiguration)
+  @objc deinit
   @objc @_Concurrency.MainActor @preconcurrency public func injectUserScript(_ userScript: WebKit.WKUserScript?)
   @objc @_Concurrency.MainActor @preconcurrency public func addScriptMessageHandler(_ name: Swift.String?)
-  @objc deinit
 }
 extension Appier.QGWKWebView : WebKit.WKScriptMessageHandler {
   @_Concurrency.MainActor @preconcurrency @objc dynamic public func userContentController(_ userContentController: WebKit.WKUserContentController, didReceive message: WebKit.WKScriptMessage)
@@ -1780,7 +1775,7 @@ extension Appier.QGWKWebView : WebKit.WKScriptMessageHandler {
   @objc public var modelId: Swift.String?
   @objc public var recId: Swift.String?
   @objc public var expType: Swift.String?
-  @objc @Appier.Default<Appier.Empty> public var items: [Appier.RecommendationProductItem] {
+  @objc @Appier.Default<Appier.Empty<[Appier.RecommendationProductItem]>> public var items: [Appier.RecommendationProductItem] {
     @objc get
     @objc set
     _modify
@@ -1851,7 +1846,7 @@ extension Appier.RecommendationRemoteService : Appier.RecommendationService {
   @objc public var modelId: Swift.String?
   @objc public var recId: Swift.String?
   @objc public var expType: Swift.String?
-  @objc @Appier.Default<Appier.Empty> public var items: [Appier.RecommendationTagItem] {
+  @objc @Appier.Default<Appier.Empty<[Appier.RecommendationTagItem]>> public var items: [Appier.RecommendationTagItem] {
     @objc get
     @objc set
     _modify
@@ -2279,44 +2274,58 @@ public protocol URLSessionProtocol {
 }
 extension Foundation.URLSession : Appier.URLSessionProtocol {
 }
-@_inheritsConvenienceInitializers @objc(LoggedEventEntity) public class LoggedEventEntity : CoreData.NSManagedObject {
-  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+public typealias LoggedEventEntityCoreDataClassSet = Foundation.NSSet
+@_inheritsConvenienceInitializers @objc(LoggedEventEntity) nonisolated public class LoggedEventEntity : CoreData.NSManagedObject {
+  @objc override nonisolated dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
   @objc deinit
 }
+public typealias LoggedEventEntityCoreDataPropertiesSet = Foundation.NSSet
 extension Appier.LoggedEventEntity {
   @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<Appier.LoggedEventEntity>
-  @objc @NSManaged dynamic public var name: Swift.String? {
+  @objc @NSManaged nonisolated dynamic public var name: Swift.String? {
     @objc get
     @objc set
   }
-  @objc @NSManaged dynamic public var parameters: Swift.String? {
+  @objc @NSManaged nonisolated dynamic public var parameters: Swift.String? {
     @objc get
     @objc set
   }
-  @objc @NSManaged dynamic public var timestamp: Swift.Int64 {
+  @objc @NSManaged nonisolated dynamic public var timestamp: Swift.Int64 {
     @objc get
     @objc set
   }
 }
-@_inheritsConvenienceInitializers @objc(LoggedEventEntityV2) public class LoggedEventEntityV2 : CoreData.NSManagedObject {
-  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+extension Appier.LoggedEventEntity : Swift.Identifiable {
+  public typealias ID = Swift.ObjectIdentifier
+}
+public typealias AIQCoreDataFoundationFrameworkSet = Foundation.NSSet
+public typealias AIQCoreDataCoreDataFrameworkManagedObject = CoreData.NSManagedObject
+public typealias LoggedEventEntityV2CoreDataClassSet = Foundation.NSSet
+@_inheritsConvenienceInitializers @objc(LoggedEventEntityV2) nonisolated public class LoggedEventEntityV2 : CoreData.NSManagedObject {
+  @objc override nonisolated dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
   @objc deinit
 }
+public typealias LoggedEventEntityV2CoreDataPropertiesSet = Foundation.NSSet
 extension Appier.LoggedEventEntityV2 {
   @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<Appier.LoggedEventEntityV2>
-  @objc @NSManaged dynamic public var name: Swift.String? {
+  @objc @NSManaged nonisolated dynamic public var name: Swift.String? {
     @objc get
     @objc set
   }
-  @objc @NSManaged dynamic public var payload: Foundation.Data? {
+  @objc @NSManaged nonisolated dynamic public var payload: Foundation.Data? {
     @objc get
     @objc set
   }
-  @objc @NSManaged dynamic public var timestamp: Swift.Int64 {
+  @objc @NSManaged nonisolated dynamic public var timestamp: Swift.Int64 {
     @objc get
     @objc set
   }
 }
+extension Appier.LoggedEventEntityV2 : Swift.Identifiable {
+  public typealias ID = Swift.ObjectIdentifier
+}
+public typealias AIQCoreDataVFoundationFrameworkSet = Foundation.NSSet
+public typealias AIQCoreDataVCoreDataFrameworkManagedObject = CoreData.NSManagedObject
 extension Appier.DataType : Swift.Equatable {}
 extension Appier.DataType : Swift.Hashable {}
 extension Appier.DataType : Swift.RawRepresentable {}
