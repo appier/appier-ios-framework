@@ -114,9 +114,9 @@
     }
 
     function setUpCreative(creativeString, hasCloseButton, platform) {
-      if (platform === 'android') {
-        window.addEventListener('resize', onWindowResize, false);
-      } else if (platform === 'ios') {
+      // A window resize without rotation (fold/unfold, Split View, Stage Manager) fires only resize
+      window.addEventListener('resize', onWindowResize, false);
+      if (platform === 'ios') {
         window.addEventListener('orientationchange', onWindowResize, false);
       }
 

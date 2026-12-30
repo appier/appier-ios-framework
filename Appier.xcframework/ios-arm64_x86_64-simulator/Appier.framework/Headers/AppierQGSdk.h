@@ -134,20 +134,20 @@ NS_ASSUME_NONNULL_BEGIN
  register along with other categories. Use `getQGSliderPushActionCategoryWithNextButtonTitle` method.
  By default, sdk will register this with deault buttons.
 
- iOS 11 and below has Next button (to scroll item) and open app button (for deeplink).
- iOS 12 and above, user interaction is enabled, so only open app button is shown.
+ Since the minimum iOS is 13.0 the carousel is scrollable by touch, so only the
+ open app button (for deeplink) is registered.
 
- @param next            optional next button title, default to '▶▶' (iOS 11 and below)
+ @param next            unused; kept for source compatibility
  @param openApp         optional open app button title, default to 'Open App'
 
  @code
  [QGSdk setCarouselNotificationCategoryWithNextButtonTitle:nil withOpenAppButtonTitle:nil];
 
- [QGSdk setCarouselNotificationCategoryWithNextButtonTitle:@"Next" withOpenAppButtonTitle:@"Check Out"];
+ [QGSdk setCarouselNotificationCategoryWithNextButtonTitle:nil withOpenAppButtonTitle:@"Check Out"];
  @endcode
 
  */
-+ (void)setCarouselNotificationCategoryWithNextButtonTitle:(nullable NSString *)next withOpenAppButtonTitle:(nullable NSString *)openApp API_AVAILABLE(ios(10.0));
++ (void)setCarouselNotificationCategoryWithNextButtonTitle:(nullable NSString *)next withOpenAppButtonTitle:(nullable NSString *)openApp;
 
 /*!
  @method
@@ -158,20 +158,20 @@ NS_ASSUME_NONNULL_BEGIN
  @discussion
  Registers the UNNotificationCategory for custom notification(Carousel) with the action buttons. If you have other notification action category, add along with this category. By default, sdk will register this with deault buttons.
 
- iOS 11 and below has Next button (to scroll item) and open app button (for deeplink).
- iOS 12 and above, user interaction is enabled, so only open app button is shown.
+ Since the minimum iOS is 13.0 the carousel is scrollable by touch, so only the
+ open app button (for deeplink) is registered.
 
- @param next            optional next button title, default to '▶▶' (iOS 11 and below)
+ @param next            unused; kept for source compatibility
  @param openApp         optional open app button title, default to 'Open App'
 
  @code
  [QGSdk getQGSliderPushActionCategoryWithNextButtonTitle:nil withOpenAppButtonTitle:nil];
 
- [QGSdk getQGSliderPushActionCategoryWithNextButtonTitle:@"Next" withOpenAppButtonTitle:@"Check Out"];
+ [QGSdk getQGSliderPushActionCategoryWithNextButtonTitle:nil withOpenAppButtonTitle:@"Check Out"];
  @endcode
 
  */
-+ (UNNotificationCategory *)getQGSliderPushActionCategoryWithNextButtonTitle:(nullable NSString *)next withOpenAppButtonTitle:(nullable NSString *)openApp API_AVAILABLE(ios(10.0));
++ (UNNotificationCategory *)getQGSliderPushActionCategoryWithNextButtonTitle:(nullable NSString *)next withOpenAppButtonTitle:(nullable NSString *)openApp;
 
 /*!
  @abstract
@@ -479,7 +479,7 @@ NS_ASSUME_NONNULL_BEGIN
  - Call from SceneDelegate scene:willConnectToSession:options:
  - Do NOT also call from AppDelegate
  
- For AppDelegate-based apps (iOS 12 and earlier):
+ For apps that do not adopt the UIScene lifecycle:
  - Call from AppDelegate application:didFinishLaunchingWithOptions:
  
  The SDK automatically handles both lifecycle models.
@@ -492,9 +492,9 @@ NS_ASSUME_NONNULL_BEGIN
 
  @discussion
  Add to your AppDelegate application:didReceiveRemoteNotification:
- Implement this method if your app supports iOS 9
- pass all the push notifications received by the app
- This method also let the sdk track app_launched event due to click on the notification sent by QGraph
+ Pass all the push notifications received by the app.
+ Retained for source compatibility only: since the minimum iOS became 13.0 the
+ body is empty and no longer tracks app_launched on a notification click.
  */
 - (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo;
 
@@ -528,7 +528,7 @@ NS_ASSUME_NONNULL_BEGIN
  @endcode
 
  */
-- (void)userNotificationCenter:(UNUserNotificationCenter *)center willPresentNotification:(UNNotification *)notification API_AVAILABLE(ios(10.0));
+- (void)userNotificationCenter:(UNUserNotificationCenter *)center willPresentNotification:(UNNotification *)notification;
 
 /*!
  @abstract
@@ -543,7 +543,7 @@ NS_ASSUME_NONNULL_BEGIN
  [[QGSdk getSharedInstance] userNotificationCenter:center didReceiveNotificationResponse:response];
  @endcode
  */
-- (void)userNotificationCenter:(UNUserNotificationCenter *)center didReceiveNotificationResponse:(UNNotificationResponse *)response API_AVAILABLE(ios(10.0));
+- (void)userNotificationCenter:(UNUserNotificationCenter *)center didReceiveNotificationResponse:(UNNotificationResponse *)response;
 
 /*!
  @abstract
@@ -900,15 +900,28 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// By calling this method, the SDK will do the necessary URL handling with Appier-integrated
 /// third-party services. eg. LINE data syncing
-/// However, you don't have to call this method if you set the `AppierAppDelegateProxyEnabled`
-/// flag to `YES` in your Info.plist.
+///
+/// You don't have to call this method if you set the `AppierAppDelegateProxyEnabled`
+/// flag to `YES` in your Info.plist. The proxy takes the URL from
+/// `application:openURL:options:` in an app that uses the app delegate life cycle, and from
+/// `scene:openURLContexts:` (or from `connectionOptions.urlContexts` when the scene connects on
+/// a cold start) in an app that uses the scene life cycle.
+/// Call this method yourself only when the proxy is disabled. Calling it as well as relying on
+/// the proxy handles the same URL twice.
 /// @param url The URL resource to open.
 - (void)handleOpenUrl:(NSURL *)url NS_SWIFT_NAME(handleOpenUrl(_:));
 
 /// By calling this method, the SDK will do the necessary URL handling with Appier-integrated
 /// third-party services. eg. LINE data syncing
-/// However, you don't have to call this method if you set the `AppierAppDelegateProxyEnabled`
-/// flag to `YES` in your Info.plist.
+///
+/// You don't have to call this method if you set the `AppierAppDelegateProxyEnabled`
+/// flag to `YES` in your Info.plist. The proxy takes the activity from
+/// `application:continueUserActivity:restorationHandler:` in an app that uses the app delegate
+/// life cycle, and from `scene:continueUserActivity:` (or from
+/// `connectionOptions.userActivities` when the scene connects on a cold start) in an app that
+/// uses the scene life cycle.
+/// Call this method yourself only when the proxy is disabled. Calling it as well as relying on
+/// the proxy handles the same activity twice.
 /// @param userActivity The activity object containing the data associated with the task the user was performing. Use the data to continue the user's activity in your iOS app.
 - (void)handleUserActivity:(NSUserActivity *)userActivity NS_SWIFT_NAME(handleUserActivity(_:));
 
